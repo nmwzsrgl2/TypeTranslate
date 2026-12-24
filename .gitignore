@@ -1,0 +1,19 @@
+# Build outputs / binaries
+/output/
+*.exe
+*.dll
+*.sys
+*.test
+
+# Local WorkBuddy memory and session data
+/.workbuddy/
+
+# Test scratch files
+/test/tmp/
+__pycache__/
+*.pyc
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store

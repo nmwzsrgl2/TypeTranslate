@@ -1,0 +1,4003 @@
+# TypeTranslate local dictionary (4000 entries)
+# Sources: HSK 3.0 word data by Yujay (hanzidrill.com/open-data), CC BY 4.0; SUBTLEX-CH (Cai & Brysbaert, 2010); curated additions.
+# Columns: zh<TAB>primary_english<TAB>english_reverse_keys
+一	one	one
+二	two	two
+两	two	
+三	three	three
+四	four	four
+五	five	five
+六	six	six
+七	seven	seven
+八	eight	eight
+九	nine	nine
+十	ten	ten
+百	hundred	hundred
+千	thousand	thousand
+万	ten thousand	ten thousand
+零	zero	zero
+半	half	half
+我	I	
+你	you	
+您	you	
+他	he	
+她	she	
+它	it	
+我们	we	
+你们	you	
+他们	they	
+她们	they	
+它们	they	
+大家	everyone	everyone|everybody
+自己	oneself	
+别人	other people	others|other people
+谁	who	
+什么	what	
+哪	which	
+哪儿	where	
+哪里	where	
+这	this	
+那	that	
+这些	these	
+那些	those	
+这里	here	
+那里	there	
+这儿	here	
+那儿	there	
+年	year	year
+月	month	month
+日	day	day|date
+天	day	sky
+今天	today	today
+明天	tomorrow	tomorrow
+昨天	yesterday	yesterday
+现在	now	now
+时候	time	time|moment
+时间	time	
+早	early	early
+晚	late	late
+早上	morning	morning
+晚上	evening	night|evening
+上午	morning	
+下午	afternoon	afternoon
+中午	noon	noon
+小时	hour	hour
+分钟	minute	minute
+分	minute	point
+秒	second	second
+周	week	week
+星期	week	
+点	o'clock	little|o'clock|a little
+久	long	long
+先	first	first|in advance
+前	front	front|before
+后	after	back|after|behind
+里	inside	inside
+外	outside	outside
+上	up	above
+下	down	below
+左	left	left
+右	right	right
+东	east	east
+南	south	south
+西	west	west
+北	north	north
+中	middle	middle
+中间	middle	
+旁边	side	side|beside
+不	not	
+没	not	have not
+很	very	
+太	too	extremely
+都	all	
+也	also	
+和	and	
+跟	with	
+但	but	yet
+就	then	
+只	only	
+再	again	
+又	again	
+还	still	still
+最	most	
+更	even more	even more
+别	don't	don't
+请	please	invite|please
+是	be	
+有	have	have|there is
+在	at	be at
+到	arrive	reach|arrive
+给	give	give
+比	than	compare
+为	for	in order to
+对	right	toward|correct
+错	wrong	wrong|mistake
+来	come	come
+去	go	go
+回	return	return|go back
+吃	eat	eat
+喝	drink	drink
+睡	sleep	sleep
+走	walk	walk
+跑	run	run
+看	look	see|look|watch
+听	listen	hear|listen
+说	speak	say|talk|speak
+讲	speak	
+问	ask	ask
+读	read	read
+写	write	write
+学	learn	learn
+教	teach	teach
+买	buy	buy
+卖	sell	sell
+拿	take	hold|take
+放	put	put
+开	open	open|drive|turn on
+关	close	close|turn off
+做	do	make
+用	use	use
+想	think	miss|think
+要	want	want
+会	can	know how to
+能	can	be able to
+可以	can	
+爱	love	love
+喜欢	like	like
+怕	fear	fear|be afraid
+哭	cry	cry
+笑	laugh	laugh|smile
+唱	sing	sing
+跳	jump	jump|dance
+飞	fly	fly
+游	swim	swim
+洗	wash	wash
+穿	wear	wear|put on
+找	look for	look for
+等	wait	wait
+坐	sit	sit
+站	stand	stand
+住	live	live|stay
+带	bring	bring|carry
+帮	help	help
+让	let	let
+叫	call	call|be called
+玩	play	play|have fun
+试	try	try
+选	choose	choose
+换	change	change|exchange
+忘	forget	forget
+记	remember	remember
+懂	understand	understand
+知道	know	know
+觉得	feel	feel
+希望	hope	hope|wish
+需要	need	need
+开始	start	begin|start
+结束	end	end|finish
+工作	work	job|work
+学习	study	study
+睡觉	sleep	
+起床	get up	get up
+吃饭	eat	have a meal
+说话	speak	
+告诉	tell	tell
+回答	answer	reply|answer
+帮助	help	
+发现	find	find|discover
+决定	decide	decide
+准备	prepare	prepare
+使用	use	
+进行	carry out	conduct|carry out
+完成	complete	complete
+参加	join	join|take part in
+介绍	introduce	introduce
+讨论	discuss	discuss
+解释	explain	explain
+翻译	translate	translate|translation
+输入	input	enter|input
+输出	output	output
+好	good	fine|good|well
+坏	bad	bad|broken
+大	big	big|large
+小	small	small
+多	many	
+少	few	
+高	tall	high|tall
+低	low	low
+长	long	
+短	short	short
+新	new	new
+旧	old	old
+老	old	
+年轻	young	young
+快	fast	fast|quick
+慢	slow	slow
+冷	cold	cold
+热	hot	hot
+暖	warm	warm
+忙	busy	busy
+累	tired	tired
+饿	hungry	hungry
+渴	thirsty	thirsty
+胖	fat	fat|chubby
+瘦	thin	slim|thin
+美	beautiful	beautiful
+漂亮	pretty	pretty
+丑	ugly	ugly
+难	difficult	hard|difficult
+容易	easy	easy
+真	real	real|true
+假	fake	fake|false
+贵	expensive	expensive
+便宜	cheap	cheap
+干净	clean	clean
+脏	dirty	dirty
+安静	quiet	quiet
+吵	noisy	noisy
+亮	bright	bright
+暗	dark	dark
+黑	black	black
+白	white	white
+红	red	red
+黄	yellow	yellow
+蓝	blue	blue
+绿	green	green
+紫	purple	purple
+灰	gray	gray
+甜	sweet	sweet
+酸	sour	sour
+苦	bitter	bitter
+辣	spicy	spicy
+咸	salty	salty
+香	fragrant	fragrant
+好吃	delicious	tasty|delicious
+好玩	fun	fun|amusing
+有趣	interesting	interesting
+无聊	bored	bored|boring
+开心	happy	happy
+高兴	happy	glad
+快乐	happy	
+难过	sad	sad
+生气	angry	angry
+着急	worried	anxious|worried
+紧张	nervous	nervous
+害怕	afraid	afraid|scared
+舒服	comfortable	comfortable
+困	sleepy	sleepy
+人	person	people|person
+水	water	water
+火	fire	fire
+山	mountain	mountain
+河	river	river
+湖	lake	lake
+海	sea	sea
+树	tree	tree
+花	flower	flower
+草	grass	grass
+猫	cat	cat
+狗	dog	dog
+鱼	fish	fish
+鸟	bird	bird
+猪	pig	pig
+牛	cow	ox|cow
+羊	sheep	goat|sheep
+马	horse	horse
+鸡	chicken	chicken
+车	car	car|vehicle
+船	boat	boat|ship
+书	book	book
+笔	pen	pen
+纸	paper	paper
+门	door	door
+窗	window	window
+床	bed	bed
+桌	table	desk|table
+家	home	home|family
+国	country	country
+钱	money	money
+雨	rain	rain
+雪	snow	snow
+风	wind	wind
+云	cloud	cloud
+电	electricity	electricity
+灯	lamp	lamp|light
+手机	phone	phone|mobile phone
+电话	phone	
+电脑	computer	computer
+网络	Internet	network|internet
+饭	meal	meal|rice
+菜	dish	dish|vegetable
+肉	meat	meat
+蛋	egg	egg
+奶	milk	milk
+茶	tea	tea
+咖啡	coffee	coffee
+药	medicine	medicine
+医院	hospital	hospital
+学校	school	school
+老师	teacher	teacher
+学生	student	student
+朋友	friend	friend
+医生	doctor	doctor
+店	shop	shop|store
+路	road	road
+街	street	street
+城市	city	city
+房	house	house
+房间	room	room
+票	ticket	ticket
+字	character	character
+词	word	word
+句子	sentence	sentence
+话	speech	words|speech
+声	sound	sound|voice
+颜色	color	color
+名字	name	name
+天气	weather	weather
+太阳	sun	sun
+月亮	moon	moon
+星星	star	star
+问题	question	problem|question
+事	matter	matter
+东西	thing	stuff|thing
+地方	place	place
+世界	world	world
+生活	life	life
+机会	chance	chance|opportunity
+办法	way	way|method
+原因	reason	cause|reason
+结果	result	result
+意思	meaning	meaning
+感觉	feeling	feeling
+想法	idea	idea
+主意	idea	
+计划	plan	plan
+目标	goal	goal
+目的	purpose	purpose
+心	heart	mind|heart
+手	hand	hand
+脚	foot	foot
+头	head	head
+眼睛	eye	eye
+耳朵	ear	ear
+嘴	mouth	mouth
+脸	face	face
+身体	body	body
+头发	hair	hair
+衣服	clothes	clothes
+鞋	shoes	shoes
+帽子	hat	hat
+包	bag	bag
+钱包	wallet	wallet
+键盘	keyboard	keyboard
+鼠标	mouse	mouse
+屏幕	screen	screen
+文件	file	file
+邮件	email	email
+密码	password	password
+账号	account	account
+软件	software	software
+硬件	hardware	hardware
+网站	website	website
+网页	web page	web page
+程序	program	program
+数据	data	data
+系统	system	system
+模型	model	model
+英语	English	english
+中文	Chinese	chinese
+英文	English	
+汉语	Chinese	
+单词	word	vocabulary
+词典	dictionary	dictionary
+次	time	occurrence
+考	test	test|examine
+号	number	number
+块	piece	yuan|piece
+岁	years old	years old
+刚	just now	barely|just now
+才	only then	only then
+队	team	team
+查	check	check|look up
+装	install	install|pretend
+遍	time	everywhere
+克	gram	gram|overcome
+封	seal	seal
+挺	quite	quite
+你好	hello	hi|hello
+您好	hello	
+早上好	good morning	good morning
+下午好	good afternoon	good afternoon
+晚上好	good evening	good evening
+晚安	good night	good night
+好的	okay	okay|all right
+太棒了	awesome	awesome
+太好了	great	great|wonderful
+辛苦了	thanks for your hard work	
+麻烦你了	sorry to trouble you	
+拜托	please	i beg you
+没事儿	it's nothing	it's nothing
+没事	it's nothing	
+不客气	you're welcome	you're welcome
+没关系	it's okay	it's okay|never mind
+不谢	you're welcome	
+当然可以	of course	of course
+没问题	no problem	no problem
+请进	come in please	come in please
+请坐	please have a seat	
+慢走	take care	take care
+一路顺风	have a good trip	
+一路平安	have a safe trip	
+怎么了	what's wrong	what's wrong
+为什么	why	
+怎么办	what should I do	
+什么时候	when	
+在哪里	where	
+多少钱	how much	how much
+多久	how long	how long
+人工智能	artificial intelligence	ai|artificial intelligence
+大模型	large language model	llm|large language model
+大语言模型	large language model	
+机器学习	machine learning	machine learning
+深度学习	deep learning	deep learning
+神经网络	neural network	neural network
+自然语言处理	natural language processing	nlp
+提示词	prompt	prompt
+提示工程	prompt engineering	prompt engineering
+生成式人工智能	generative AI	generative ai
+聊天机器人	chatbot	chatbot
+智能助手	AI assistant	ai assistant
+语音识别	speech recognition	speech recognition
+图像识别	image recognition	image recognition
+云计算	cloud computing	cloud computing
+大数据	big data	big data
+区块链	blockchain	blockchain
+元宇宙	metaverse	metaverse
+虚拟现实	virtual reality	virtual reality
+增强现实	augmented reality	augmented reality
+自动驾驶	autonomous driving	autonomous driving
+电动汽车	electric vehicle	ev|electric vehicle
+新能源汽车	new energy vehicle	new energy vehicle
+高铁	high-speed rail	high-speed rail
+二维码	QR code	qr code
+扫码	scan the code	scan the code
+网购	online shopping	online shopping
+直播	live streaming	livestream|live streaming
+短视频	short video	short video
+视频	video	video
+音频	audio	audio
+电子邮件	email	
+短信	text message	sms|text message
+下载	download	download
+上传	upload	upload
+安装	install	
+卸载	uninstall	uninstall
+更新	update	update
+升级	upgrade	upgrade
+备份	backup	backup
+浏览器	browser	browser
+搜索引擎	search engine	search engine
+数据库	database	database
+服务器	server	server
+操作系统	operating system	operating system
+显示器	monitor	monitor
+摄像头	camera	camera|webcam
+耳机	headphones	earphones|headphones
+充电器	charger	charger
+充电宝	power bank	power bank
+数据线	data cable	data cable
+用户名	username	username
+验证码	verification code	verification code
+链接	link	link
+插件	plugin	plugin
+驱动	driver	driver
+死机	crash	crash|freeze
+卡顿	lag	lag|stutter
+重启	restart	restart
+刷新	refresh	refresh
+复制	copy	copy
+粘贴	paste	paste
+剪切	cut	cut
+撤销	undo	undo
+删除	delete	delete
+保存	save	save
+搜索	search	search
+点击	click	click
+登录	log in	login|log in
+注册	register	sign up|register
+退出	exit	exit|log out
+发布	release	publish|release
+上线	launch	launch|go live
+下线	offline	offline|take down
+版本	version	version
+功能	feature	feature|function
+界面	interface	ui|interface
+交互	interaction	interaction
+体验	experience	experience
+用户	user	user
+客户	customer	client|customer
+反馈	feedback	feedback
+优化	optimize	optimize|optimization
+迭代	iterate	iterate|iteration
+测试	test	testing
+开发	develop	develop|development
+设计	design	design
+产品	product	product
+运营	operations	operations
+需求	requirement	demand|requirement
+项目	project	project
+任务	task	task
+会议	meeting	meeting
+汇报	report	report|report to
+总结	summary	summary|summarize
+复盘	review	review|retrospect
+进度	progress	progress
+排期	schedule	schedule
+截止日期	deadline	deadline
+会议纪要	meeting minutes	meeting minutes
+文档	document	document
+表格	spreadsheet	spreadsheet
+演示文稿	presentation	slides|presentation
+加油	come on	refuel|come on|keep it up
+突然	suddenly	sudden|suddenly
+发挥	bring into play	bring into play
+启示	inspiration	enlighten|inspiration
+只好	have to	have to|be forced to
+看似	seem	seem|seemingly
+建立	build	build|establish
+表明	show	show|indicate|make clear
+观众	audience	audience|spectator
+欢乐	joyful	joyful
+爸爸	father	dad|father
+白天	daytime	daytime
+包子	steamed stuffed bun	steamed stuffed bun
+杯子	cup	cup
+不要	do not	do not
+超市	supermarket	supermarket
+出租车	taxi	taxi
+打电话	make a phone call	
+大学	university	university
+大学生	university student	university student
+弟弟	younger brother	younger brother
+电视	television	tv|television
+电影	movie	movie
+电影院	cinema	cinema
+读书	read	attend school
+对不起	sorry	sorry
+多少	how many	how many
+儿子	son	son
+饭店	restaurant	restaurant
+飞机	airplane	airplane
+非常	very	
+哥哥	older brother	older brother
+公司	company	company
+孩子	child	child
+汉字	Chinese character	chinese character
+好看	good-looking	attractive|good-looking
+好听	pleasant to hear	nice-sounding|pleasant to hear
+好玩儿	fun	
+火车	train	train
+鸡蛋	egg	
+家人	family members	family members
+饺子	dumpling	dumpling
+姐姐	older sister	older sister
+今年	this year	this year
+开车	drive a car	drive a car
+看病	see a doctor	see a doctor
+看见	see	catch sight of
+妈妈	mother	mom|mother
+没有	not have	did not|not have
+妹妹	younger sister	younger sister
+米饭	cooked rice	cooked rice
+面包	bread	bread
+面条儿	noodles	noodles
+明年	next year	next year
+哪个	which one	which one
+哪些	which ones	which ones
+那边	over there	over there
+那个	that one	that one
+男朋友	boyfriend	boyfriend
+牛奶	milk	
+女儿	daughter	daughter
+女朋友	girlfriend	girlfriend
+女士	lady	lady
+苹果	apple	apple
+请问	excuse me	excuse me
+去年	last year	last year
+认识	know	
+商店	shop	
+上班	go to work	go to work
+上课	have class	have class|attend class
+上学	go to school	go to school
+生病	fall ill	be ill|fall ill
+书店	bookstore	bookstore
+水果	fruit	fruit
+听见	hear	
+同学	classmate	classmate
+外边	outside	
+晚饭	dinner	dinner
+午饭	lunch	lunch
+下班	finish work	finish work|get off work
+下课	finish class	finish class|class is over
+下雨	rain	
+先生	mister	sir|mister
+小朋友	child	little friend
+小学	primary school	primary school|elementary school
+小学生	primary school student	primary school student
+谢谢	thank you	thanks|thank you
+星期日	Sunday	sunday
+星期天	Sunday	
+休息	rest	rest|take a break
+一半	half	
+一点儿	a little	
+一下	once	once|briefly
+一些	some	a few
+椅子	chair	chair
+有的	some	
+有点儿	a bit	bit|a bit|somewhat
+有些	some	
+再见	goodbye	goodbye|see you again
+早饭	breakfast	breakfast
+怎么	how	
+怎么样	how is it	how about|how is it
+这边	here	this side
+这个	this one	this one
+正在	in the middle of	
+中国	China	china
+中学	middle school	middle school|secondary school
+中学生	middle school student	middle school student
+桌子	table	
+做饭	cook	cook|prepare a meal
+爱好	hobby	hobby
+白色	white	
+帮忙	help	lend a hand
+本子	notebook	notebook
+不错	not bad	not bad|pretty good
+不好意思	embarrassed	embarrassed
+车站	bus or train station	
+出国	go abroad	go abroad
+出来	come out	come out
+出门	go out	go out|leave home
+出去	go out	
+从小	from childhood	from childhood
+打车	take a taxi	hail a cab|take a taxi
+打开	open	
+但是	but	
+地铁	subway	subway|underground train
+饭馆	restaurant	eatery
+高中	senior high school	senior high school
+个子	height	height|stature
+公交车	bus	bus
+过来	come over	come over
+过年	celebrate the New Year	
+过去	pass	pass|go by
+还是	or	
+黑色	black	
+红茶	black tea	black tea
+红色	red	
+后面	behind	at the back
+回来	come back	come back
+回去	go back	
+机场	airport	airport
+机票	plane ticket	plane ticket
+记得	remember	
+教室	classroom	classroom
+进来	come in	come in
+进去	go in	go in
+经常	often	often
+酒店	hotel	hotel
+开学	school to open	school to open
+考试	exam	exam|take an exam
+可能	possible	maybe|possible
+裤子	trousers	pants|trousers
+快要	be about to	be about to
+篮球	basketball	basketball
+里面	inside	interior
+路上	on the road	on the way|on the road
+旅游	travel	travel|tourism
+绿茶	green tea	green tea
+绿色	green	
+没意思	boring	
+门口	doorway	doorway
+门票	entrance ticket	admission fee|entrance ticket
+那么	so	like that
+那样	that way	that way
+奶茶	milk tea	milk tea|bubble tea
+奶奶	grandmother	grandmother
+男孩儿	boy	boy
+女孩儿	girl	girl
+跑步	run	jogging
+妻子	wife	wife
+起来	get up	stand up
+前面	in front	in front
+商场	shopping mall	shopping mall|department store
+上来	come up	come up|come upstairs
+上面	above	on top
+上去	go up	go up
+上网	surf the Internet	go online|surf the internet
+生日	birthday	birthday
+事情	matter	affair
+手表	wristwatch	wristwatch
+书包	schoolbag	schoolbag
+虽然	although	although
+所以	so	
+跳舞	dance	
+外国	foreign country	foreign country
+外面	outside	
+网上	on the Internet	on the internet
+洗手间	toilet	toilet|restroom
+下来	come down	come down
+下面	below	next
+下去	go down	go down
+小孩儿	child	kid
+小时候	in one's childhood	in one's childhood
+姓名	name	
+药店	pharmacy	pharmacy|drugstore
+爷爷	grandfather	grandfather
+一会儿	a while	while|a while|a moment
+一起	together	together
+已经	already	already
+因为	because	because|because of
+游泳	swim	
+有时	sometimes	sometimes
+有意思	interesting	
+右边	right side	right side
+运动	sport	sport
+丈夫	husband	husband
+这么	so	this way
+这样	so	like this
+走路	walk	go on foot
+足球	football	soccer|football
+左边	left side	left side
+阿姨	auntie	auntie|cleaning lady
+爱人	spouse	spouse|husband or wife
+安全	safe	safe|safety|secure
+班级	class	class|class group
+搬家	move house	move house
+办公室	office	office
+半天	half a day	half a day|quite a while
+报纸	newspaper	newspaper
+北方	north	
+比较	relatively	fairly|relatively
+比如	for example	such as|for example
+比赛	match	match|competition
+笔记	notes	notes|take notes
+笔记本	notebook	laptop
+必须	must	
+变成	turn into	turn into
+变化	change	variation
+表演	perform	perform|performance
+别的	other	else
+宾馆	hotel	guesthouse
+冰激凌	ice cream	ice cream
+冰箱	refrigerator	refrigerator
+病人	patient	patient|sick person
+不但	not only	not only
+不见	be missing	not see|be missing
+不久	soon	soon|before long
+不同	different	different|not the same
+不行	no good	no good|not okay|won't do
+不用	need not	no need|need not
+菜单	menu	menu
+草地	grassland	lawn|grassland
+差不多	almost	almost|nearly|about the same
+常常	often	
+常见	common	common|see often
+常用	commonly used	commonly used|in common use
+衬衫	shirt	shirt
+成绩	grades	grades|results
+迟到	be late	be late|arrive late
+出发	set out	depart|set out
+出生	be born	be born
+出院	leave hospital	be discharged|leave hospital
+初中	junior high school	junior high school
+除了	besides	besides|except for
+春天	spring	spring
+聪明	clever	clever|intelligent
+打扫	clean	
+打算	plan	intend
+大概	probably	probably|general idea
+大人	adult	adult|grown-up
+大小	size	size|big or small
+大熊猫	giant panda	giant panda
+大衣	overcoat	topcoat|overcoat
+担心	worry	worry|be anxious
+蛋糕	cake	cake
+当然	of course	
+到处	everywhere	all over
+得到	get	get
+得分	score	score|score points
+地点	place	location
+地图	map	map
+电梯	elevator	lift|elevator
+电子书	e-book	e-book
+东北	northeast	northeast|the northeast
+东方	east	orient|the orient
+东南	southeast	southeast
+冬天	winter	winter
+懂得	understand	know how
+动物	animal	animal
+动物园	zoo	zoo
+短裤	shorts	shorts
+锻炼	exercise	exercise
+对话	dialogue	dialogue|have a dialogue
+而且	moreover	and also|moreover
+发烧	have a fever	have a fever|run a temperature
+发生	happen	occur|happen
+发展	develop	
+方便	convenient	handy|convenient
+方便面	instant noodles	instant noodles
+方法	method	
+方向	direction	direction|orientation
+房子	house	
+放假	have a vacation	be on holiday|have a vacation
+放心	feel relieved	feel relieved
+放学	finish classes for the day	
+分开	separate	separate
+夫妻	husband and wife	couple|husband and wife
+服务	service	serve|service
+附近	nearby	nearby|neighborhood
+复习	review	
+感到	feel	sense
+感冒	catch a cold	catch a cold
+感兴趣	be interested	be interested
+刚才	just now	moment ago|a moment ago
+刚刚	just	
+根据	according to	base on|according to
+工作日	workday	weekday|workday
+公斤	kilogram	kilogram
+公园	park	park
+故事	story	tale|story
+关机	turn off	shut down
+关系	relationship	relation|relationship
+关心	care about	care about|be concerned with
+关于	about	about|concerning
+关注	pay close attention to	
+国家	country	
+过节	celebrate a festival	celebrate a festival
+好多	so many	lot of|so many|a lot of
+好久	a long time	ages|long time|a long time
+好像	seem	
+号码	number	
+合适	suitable	fit|suitable
+黑板	blackboard	blackboard
+红绿灯	traffic light	traffic light
+后来	later	later
+后年	year after next	year after next
+后天	day after tomorrow	day after tomorrow
+护照	passport	passport
+花园	garden	garden
+画家	painter	artist|painter
+欢迎	welcome	welcome
+环境	environment	environment
+黄色	yellow	
+或者	or	
+几乎	almost	
+季节	season	season
+假期	vacation	vacation|holiday period
+坚持	persist	hold on|persist|insist on
+检查	examine	inspection
+检票	check tickets	check tickets
+简单	simple	brief|simple
+见面	meet	meet|see each other
+健康	healthy	health|healthy
+节目	program	performance item
+节日	festival	festival
+结婚	marry	marry|get married
+姐妹	sisters	sisters
+解决	solve	solve|settle|resolve
+经过	pass by	pass by|go through
+经理	manager	manager
+开花	blossom	blossom
+开会	hold a meeting	hold a meeting|attend a meeting
+开机	turn on	boot up
+看来	it seems	it seems
+可爱	lovely	cute|lovely|lovable
+可是	but	
+客人	guest	guest|visitor
+课本	textbook	textbook
+课文	text	text|lesson text
+空调	air conditioning	air conditioning
+筷子	chopsticks	chopsticks
+矿泉水	mineral water	mineral water
+来自	come from	be from|come from
+老人	old people	elderly|old people
+离开	leave	leave|depart from
+礼物	gift	gift
+历史	history	history
+练习	practice	practice
+凉快	cool	cool|pleasantly cool
+聊天儿	chat	chat|have a chat
+了解	understand	find out|know well
+邻居	neighbor	neighbor
+留学	study abroad	study abroad
+留学生	international student	international student|student studying abroad
+楼梯	stairs	stairs|staircase
+路边	roadside	roadside|by the road
+路口	crossroads	crossroads|intersection
+马路	road	
+马上	at once	at once
+满意	satisfied	pleased|satisfied
+面前	in front of	in front of
+名单	name list	roster|name list
+名人	famous person	celebrity|famous person
+明白	understand	plain
+男人	man	man
+男生	male student	schoolboy|male student
+南方	south	
+难看	ugly	
+难题	difficult problem	tough question|difficult problem
+难听	unpleasant to hear	grating|unpleasant to hear
+年级	grade	grade
+努力	work hard	work hard|hardworking|make an effort
+女人	woman	woman
+女生	girl student	schoolgirl|girl student
+拍照	take photos	take photos
+盘子	plate	plate
+啤酒	beer	beer
+平时	usually	usually|ordinarily|at ordinary times
+瓶子	bottle	bottle
+其实	actually	actually
+其他	other	
+奇怪	strange	odd|strange|surprising
+起飞	take off	take off
+汽车	car	automobile
+铅笔	pencil	pencil
+前年	year before last	year before last
+前天	day before yesterday	day before yesterday
+清楚	clear	clear|understand clearly
+请假	ask for leave	ask for leave
+请客	treat somebody	stand a treat|treat somebody
+秋天	autumn	fall|autumn
+球场	ball court	ball court|sports ground
+裙子	skirt	skirt
+然后	then	after that
+热情	warm	hospitable|enthusiastic
+认得	recognize	recognize
+认为	think	hold the view
+认真	conscientious	earnest|conscientious
+如果	if	in case
+沙发	sofa	sofa
+上衣	top	top|jacket|upper outer garment
+勺子	spoon	ladle|spoon
+身边	at one's side	at one's side
+身高	height	
+声音	sound	
+收到	receive	receive
+受到	receive	
+叔叔	uncle	uncle
+数学	mathematics	math|mathematics
+水平	level	level
+司机	driver	
+四季	four seasons	four seasons
+特别	special	special|particular
+提高	raise	raise
+体育	physical education	sports|physical education
+体育馆	gymnasium	stadium|gymnasium
+听说	hear	
+同事	colleague	workmate|colleague
+同意	agree	agree|consent|approval
+图书馆	library	library
+外地	other parts of the country	another place
+外卖	food delivery	takeout|food delivery|order takeout
+外语	foreign language	foreign language
+晚点	be late	be delayed
+晚会	evening party	evening party|evening get-together
+网球	tennis	tennis
+忘记	forget	
+卫生间	bathroom	bathroom
+为了	in order to	
+文化	culture	culture|cultural
+屋子	room	
+西北	northwest	northwest
+西方	west	occident|the occident
+西瓜	watermelon	watermelon
+西南	southwest	southwest
+习惯	be used to	habit|be used to
+洗衣机	washing machine	washing machine
+洗澡	take a bath	take a bath|have a shower
+喜爱	love	be fond of
+夏天	summer	summer
+相信	believe	believe|be convinced of
+香蕉	banana	banana
+箱子	box	box|trunk
+相机	camera	
+小区	residential community	housing estate|residential community
+小心	careful	careful|be cautious
+校园	campus	campus
+校长	principal	principal|headmaster
+心里	in the heart	in the mind|in the heart
+新年	New Year	new year
+新闻	news	news
+新鲜	fresh	fresh
+信用卡	credit card	credit card
+行李	luggage	baggage|luggage
+兴趣	interest	interest
+休假	be on leave	be on leave|take a vacation
+选择	choose	choice|option
+学期	term	term|semester
+牙刷	toothbrush	toothbrush
+要求	demand	require
+一般	general	so-so|general
+一边	on one hand	on one hand
+一定	certainly	surely|definite|certainly
+一共	altogether	altogether
+一块儿	together	a piece
+一样	same	alike
+一直	continuously	continuously
+以后	after	
+以前	before	
+以上	above	
+以外	besides	other than
+以为	think	assume
+以下	below	following
+音乐	music	music
+银行	bank	bank
+银行卡	bank card	bank card
+饮料	drink	beverage
+应该	should	ought to|be expected
+影响	influence	influence
+邮箱	mailbox	mailbox|email inbox
+游客	tourist	tourist
+游戏	game	game
+有关	related to	concerned|related to
+有名	famous	famous
+有用	useful	useful|helpful
+羽毛球	badminton	badminton
+雨衣	raincoat	raincoat
+语言	language	language
+遇到	come across	come across
+遇见	meet	
+愿意	be willing to	wish to|be willing to
+运动会	sports meet	sports meet|athletic meeting
+运动员	athlete	athlete|sportsman
+咱们	we	
+怎样	how	what kind|in what way
+照顾	look after	look after|show consideration
+照片	photo	photo
+照相	take a picture	take a picture
+直到	until	until
+只能	can only	can only
+只是	only	merely|just that
+只要	so long as	only if|so long as|provided that
+只有	only have	only have
+终于	finally	at last|finally
+重要	important	important|significant
+周末	weekend	weekend
+主要	main	main
+住院	be in hospital	be in hospital|be hospitalized
+注意	pay attention to	care|take note|pay attention to
+自行车	bicycle	bike|bicycle
+字典	character dictionary	character dictionary
+总是	always	always
+最好	had better	had better
+最后	last	last
+最近	recently	lately|recently
+作业	homework	homework|assignment
+做客	be a guest	be a guest|visit somebody's home
+爱情	love	romance
+爱心	loving heart	loving heart|care and compassion
+安检	security check	security check
+安排	arrange	arrange|arrangement
+按时	on time	on time|punctually
+按照	according to	in accordance with
+白酒	liquor	liquor|strong white spirits
+办公	work	handle official business
+办理	handle	handle
+办事	handle affairs	run errands|handle affairs
+保护	protect	protect|preserve|protection
+保证	guarantee	guarantee
+报考	apply for	apply for|enter oneself for
+报名	sign up	enroll
+抱歉	sorry	apologetic
+背包	backpack	backpack|knapsack
+北部	northern part	northern part
+本科	undergraduate	undergraduate|bachelor's program
+本来	originally	naturally|originally
+鼻子	nose	nose
+笔试	written examination	written examination
+毕业	graduate	graduate|graduation
+毕业生	graduate	
+便于	easy to	easy to|convenient for
+标准	standard	standard|criterion|up to standard
+表示	express	express
+表现	behave	behave|show off
+表扬	praise	praise|commendation
+饼干	biscuit	biscuit|cracker
+并且	and	
+播放	broadcast	broadcast
+博士	doctor	phd holder
+不必	need not	not have to
+不便	inconvenient	inconvenient|inappropriate
+不得不	have to	cannot but
+不断	unceasingly	constantly|unceasingly
+不够	not enough	not up to|not enough
+不管	no matter	no matter|not to care|regardless of
+不光	not only	not just
+不过	however	however
+不仅	not only	
+不论	no matter	regardless
+不满	dissatisfied	resentful|dissatisfied
+不如	not as good as	inferior to|might as well
+部分	part	part|portion|section
+部门	department	department
+材料	material	material
+参观	visit	visit|look around
+参赛	take part in a competition	
+餐厅	dining hall	dining hall
+操场	playground	playground
+厕所	toilet	
+茶叶	tea	
+查看	check	look over
+查找	search for	search for
+差点儿	almost	
+产生	produce	arise|produce|bring about
+超过	exceed	exceed
+车速	speed of a vehicle	
+车位	parking space	parking spot|parking space
+成功	succeed	succeed|success|successful
+成为	become	become
+诚实	honest	honest|truthful
+乘客	passenger	passenger
+乘坐	ride in	ride in
+吃惊	be startled	be shocked|be startled
+重新	again	anew
+出差	go on a business trip	
+出口	exit	outlet
+出现	appear	appear|emerge
+出行	travel	
+出租	rent out	for hire|rent out
+厨房	kitchen	kitchen
+厨师	cook	chef
+窗户	window	
+词语	word	
+此次	this time	this time
+此外	besides	in addition
+从此	from then on	from then on
+从来	always	ever|at all times
+从中	from among it	out of it|from among it
+粗心	careless	careless|thoughtless
+错过	miss	
+错误	mistake	error
+答应	agree	
+达到	reach	attain|achieve
+答案	answer	solution
+打败	defeat	beat|defeat
+打工	work a part-time job	
+打扰	disturb	disturb
+打印	print	print
+打印机	printer	printer
+打招呼	greet	greet|say hello
+打折	give a discount	be on sale|give a discount
+打针	have an injection	get a shot|have an injection
+大巴	coach	coach|big bus
+大大	greatly	greatly|enormously
+大量	a large number of	large number of
+大赛	grand competition	major contest|grand competition
+大厅	hall	hall|lobby
+大约	approximately	approximately
+大自然	nature	nature|mother nature
+大夫	doctor	
+袋子	bag	sack
+单位	work unit	work unit|place of employment
+当时	at that time	at that time
+导游	tour guide	tour guide
+到底	on Earth	on earth
+到来	arrival	advent|arrival
+道路	road	path
+道歉	apologize	apologize
+得意	pleased with oneself	proud of oneself|pleased with oneself
+登机	board a plane	board a plane
+等到	by the time	by the time
+低价	low price	low price|bargain price
+低温	low temperature	low temperature
+低于	be lower than	be lower than
+底下	under	at the bottom
+地球	the Earth	earth|globe|the earth
+地址	address	address
+点名	call the roll	call the roll|name sb publicly
+点头	nod	nod
+电动车	electric bike	electric bike
+电视剧	TV series	tv series|soap opera
+调查	investigate	survey|investigate|investigation
+东部	eastern part	eastern part
+动车	bullet train	bullet train
+动作	action	action|movement
+读者	reader	reader
+堵车	traffic jam	traffic jam
+肚子	belly	belly|abdomen|stomach
+度假	go on vacation	go on vacation|spend a holiday
+队员	team member	team member
+队长	team captain	captain|team captain
+对方	other side	other side|other party
+对面	opposite	opposite|across the way
+对于	with regard to	with regard to
+多么	how	
+多数	majority	majority
+多样	varied	varied|diverse|many-sided
+儿童	children	children
+发出	send out	send out
+发送	send	send|dispatch
+法律	law	law|statute
+烦恼	vexed	vexed|worries
+反对	oppose	oppose|be against|opposition
+方面	respect	field|respect
+方式	way	manner
+房东	landlord	landlady|landlord
+房租	rent	rent
+放弃	give up	abandon|give up
+放松	relax	relax|loosen
+费用	cost	cost|expense|expenditure
+分数	score	mark|fraction
+分为	divide into	fall into|divide into
+丰富	rich	rich|enrich|plentiful
+风景	scenery	scenery|landscape
+否则	otherwise	otherwise
+符合	accord with	conform to|tally with|accord with
+父母	parents	parents
+父女	father and daughter	father and daughter
+父亲	father	
+父子	father and son	father and son
+负责	be responsible for	be responsible for
+负责人	person in charge	leader|person in charge
+复印	photocopy	duplicate|photocopy
+复杂	complicated	complex|complicated
+改变	change	alter
+干杯	toast	toast|cheers|drink a toast
+赶紧	hastily	hastily|lose no time
+赶快	at once	quickly
+赶上	catch up with	catch|catch up with
+感动	moved	moved|touched
+感情	emotion	emotion|affection
+感人	moving	moving|touching
+感受	experience	
+感谢	thank	thank|gratitude
+干活儿	work	do manual labor
+钢琴	piano	piano
+高价	high price	high price|expensive price
+高考	college entrance examination	
+高速	high speed	high speed|high-speed
+高温	high temperature	high heat|high temperature
+高于	be higher than	be higher than
+胳膊	arm	arm
+歌声	singing	singing|sound of singing
+歌手	singer	singer|vocalist
+各地	various places	various places
+各个	each	various
+各位	everybody	ladies and gentlemen
+各种	all kinds of	all kinds of|every sort of
+更加	even more	further|still more
+工厂	factory	factory
+工人	worker	worker
+工资	salary	wages|salary
+公共	public	public|communal
+公里	kilometer	kilometer
+公路	highway	highway
+功夫	kung fu	effort|kung fu
+功课	schoolwork	lessons|schoolwork
+共同	common	joint
+购买	purchase	purchase
+购物	shop	shopping
+估计	estimate	reckon|estimate
+姑娘	girl	young woman
+鼓励	encourage	urge|encourage|encouragement
+故意	deliberately	on purpose|deliberately|intentionally
+顾客	customer	shopper
+关键	key	key|critical point
+观看	watch	
+管理	manage	manage|management|administration
+广播	broadcast	radio
+广告	advertisement	commercial|advertisement
+规定	stipulate	stipulate|regulation
+国籍	nationality	citizenship|nationality
+国际	international	international|international affairs
+果汁	fruit juice	fruit juice
+过程	process	course|process|procedure
+海洋	ocean	ocean
+害羞	shy	shy|blush|bashful
+寒假	winter vacation	winter vacation
+寒冷	cold	chilly
+航班	scheduled flight	flight number|scheduled flight
+好处	benefit	gain|benefit
+好好	carefully	properly|carefully|one's heart's content
+好笑	funny	funny|laughable
+合格	qualified	qualified
+盒子	box	carton
+红包	red envelope	red packet|red envelope
+后悔	regret	regret|repent
+忽然	suddenly	
+互联网	the Internet	the internet
+互相	each other	mutually|each other
+护士	nurse	nurse
+话剧	modern drama	stage play|modern drama
+怀疑	suspect	suspect
+坏处	harm	harm|danger|disadvantage
+环保	environmental protection	environmental protection|environmentally friendly
+换乘	transfer	transfer
+回复	reply	
+回信	reply to a letter	a reply
+回忆	recall	memory|recall
+会员	member	member
+活动	move about	activity|move about
+活泼	lively	lively|vivacious
+获得	obtain	obtain|acquire
+获奖	win a prize	be awarded|win a prize
+获取	obtain	
+积极	active	active|positive|energetic
+积累	accumulate	build up|accumulate
+基本	basic	basic|fundamental
+基本上	basically	basically|on the whole
+基础	base	base|foundation
+激动	excited	excite|excited|agitated
+及时	timely	timely|in time|promptly
+即使	even if	even if
+记者	journalist	reporter|journalist
+技术	technology	technology
+既然	since	since|now that
+继续	continue	continue|go on with
+加班	work overtime	work overtime
+加快	speed up	quicken|speed up
+加强	strengthen	enhance|reinforce|strengthen
+加入	join	add in
+加上	plus	plus|add on
+加油站	gas station	gas station|filling station
+家具	furniture	furniture
+家庭	family	household
+家乡	native place	hometown|native place
+家长	parent	parent|guardian
+价格	price	price
+价钱	price	
+假日	holiday	day off|holiday
+减轻	lighten	lighten|alleviate
+减少	reduce	lessen|reduce|decrease
+建议	suggest	suggest|suggestion
+健身	work out	fitness|keep fit|work out
+健身房	gym	gym|fitness center
+将来	future	future|in the future
+将要	will	going to
+奖金	bonus	bonus|premium|prize money
+奖学金	scholarship	scholarship
+降低	reduce	lower|cut down
+降价	cut prices	cut prices|lower the price
+降落	land	land|touch down
+降温	cool down	cool down|temperature drop
+交警	traffic police	traffic police|traffic policeman
+交流	exchange	
+交通	traffic	traffic|communications|transportation
+郊区	suburbs	suburbs
+骄傲	proud	pride|proud|arrogant
+叫作	be called	be known as
+教练	coach	trainer|instructor
+教师	teacher	teaching staff
+教授	professor	professor
+教学	teaching	teaching|instruction
+教育	education	educate|education
+接受	accept	accept
+接着	then	carry on
+街道	street	subdistrict
+节假日	holidays and festivals	public holidays|holidays and festivals
+节约	save	use sparingly
+结账	pay the bill	check out|pay the bill
+今后	from now on	henceforth|from now on
+仅仅	only	
+尽管	even though	go ahead|even though|feel free to
+进入	enter	get into
+禁止	prohibit	ban|forbid|prohibit
+京剧	Beijing opera	peking opera|beijing opera
+经济	economy	economy|economics|financial
+经历	experience	
+经验	experience	have experience of
+精彩	wonderful	splendid|brilliant
+景点	scenic spot	scenic spot|tourist attraction
+景区	scenic area	scenic area|tourist area
+景色	scenery	
+警察	police	police|policeman|policewoman
+竞争	compete	compete
+竟然	unexpectedly	unexpectedly|one's surprise
+镜子	mirror	mirror
+究竟	actually	
+就是	precisely	precisely
+举办	hold	
+举例	give an example	give an example|cite an instance
+举行	hold	
+拒绝	refuse	refuse|reject|decline
+剧院	theater	theater|playhouse
+距离	distance	distance|be apart from
+聚餐	have a dinner party	group meal
+聚会	get together	party|gathering|get together
+开玩笑	joke	joke|make fun of|play a joke
+看法	view	view
+考虑	consider	consider|think over|take into account
+考生	examination candidate	test-taker|examination candidate
+科技	science and technology	science and technology
+科学	science	science|scientific
+咳嗽	cough	cough
+可惜	it's a pity	it's a pity|unfortunately
+客气	polite	polite|be polite|courteous
+客厅	living room	parlor|living room
+课程	curriculum	curriculum
+课堂	classroom	class period
+肯定	certain	be sure|certain|affirmative
+空气	air	air
+恐怕	I'm afraid	i'm afraid
+口语	spoken language	spoken language
+快餐	fast food	fast food|quick meal
+快递	express delivery	courier|send by courier|express delivery
+快速	fast	
+困难	difficult	hardship|difficulty|financial difficulties
+垃圾	garbage	trash|garbage|rubbish
+来得及	there is still time	
+浪费	waste	waste|squander
+浪漫	romantic	romantic|romanticism
+老虎	tiger	tiger
+老家	native place	one's home village
+老年	old age	old age
+老是	always	
+冷静	calm	calm|calm down
+礼貌	politeness	courtesy|politeness
+理发	have a haircut	cut hair|have a haircut
+理解	understand	comprehend|understanding
+理想	ideal	ideal|be ideal
+力气	strength	strength
+厉害	terrible	fierce|terrible|formidable
+例如	for example	for instance
+例子	example	example|instance
+联系	contact	contact|connection|get in touch
+零花钱	pocket money	allowance|pocket money
+零钱	small change	loose change|small change
+零食	snacks	snacks|nibbles
+零下	below zero	below zero
+另外	other	separately
+留下	leave behind	remain|leave behind
+流利	fluent	fluent|smooth
+流行	be popular	be popular|prevalence|be in fashion
+路过	pass by	
+旅馆	inn	inn
+旅客	passenger	traveler|hotel guest
+旅行	travel	trip
+律师	lawyer	lawyer|attorney
+麻烦	troublesome	troublesome
+馒头	steamed bun	steamed bun
+毛巾	towel	towel
+毛衣	sweater	sweater|woolen sweater
+美好	fine	glorious
+美景	beautiful scenery	fine view|beautiful scenery
+美丽	beautiful	
+美食	delicacies	fine food|delicacies|gourmet food
+梦想	dream	dream|dream of
+免费	free	free
+面对	face	confront|be up against
+面试	interview	interview
+民族	nation	nation|ethnic group
+母女	mother and daughter	mother and daughter
+母亲	mother	
+母子	mother and son	mother and son
+目的地	destination	destination
+目前	at present	currently|at present|at the moment
+耐心	patient	patience
+男士	gentleman	gentleman
+男性	male	male|male sex
+南部	southern part	southern part
+难受	feel unwell	upset|feel unwell|uncomfortable
+难忘	unforgettable	memorable|unforgettable
+内容	content	content
+内心	inner	inner|inward
+能否	whether or not one can	can or cannot
+能够	be able to	be capable of
+能力	capability	capability|competence
+年底	end of the year	
+年龄	age	age
+农村	countryside	rural area|countryside
+女性	female	female|female sex
+暖和	warm	warm up|nice and warm
+偶尔	occasionally	occasionally
+排队	line up	line up|queue up
+排球	volleyball	volleyball
+牌子	brand	brand
+判断	judge	judge|judgment|determine
+批评	criticize	criticism|criticize
+皮肤	skin	skin
+皮鞋	leather shoes	leather shoes
+脾气	temper	temper|bad temper
+乒乓球	table tennis	ping-pong|table tennis
+平常	ordinary	ordinary
+葡萄	grape	grape
+葡萄酒	wine	wine
+普遍	universal	prevalent|universal|widespread
+普通	common	
+普通话	Mandarin	mandarin|common speech
+期末	end of term	end of term
+期中	mid-term	mid-term
+其次	secondly	secondly|secondarily
+其中	among them	in which|of which|among them
+起到	play	
+气候	climate	climate
+气温	air temperature	air temperature
+汽水	soda	soda|soft drink|fizzy drink
+千克	kilogram	
+千万	must	ten million|by all means
+签证	visa	visa
+前方	ahead	ahead|ahead of one
+前后	around	around|front and back|before and after
+巧克力	chocolate	chocolate
+亲戚	relative	kin|relative
+青年	youth	youth|young person
+轻松	relaxed	relaxed
+情况	situation	situation|circumstances
+庆祝	celebrate	celebrate
+球队	team	
+球迷	fan	fan|ball-game fan
+区别	difference	difference|distinction|distinguish
+取得	obtain	
+取消	cancel	cancel|abolish|call off
+全部	whole	whole|entire|total amount
+全都	all	without exception
+全球	global	global|worldwide|whole world
+全身	whole body	whole body
+缺点	shortcoming	shortcoming
+缺少	lack	lack|shortage|be short of
+确实	indeed	indeed|really|be true
+然而	however	
+热闹	lively	bustling|liven up
+人生	life	one's lifetime
+人数	number of people	number of people
+人员	personnel	crew|staff|personnel
+任何	any	whichever|no matter what
+仍然	still	
+日常	daily	daily|everyday|day-to-day
+日记	diary	diary|keep a diary
+日期	date	
+日子	days	days
+入口	entrance	entrance|entry point
+入学	start school	start school
+入住	check in	check in|move into
+散步	take a walk	take a walk
+森林	forest	forest
+伤心	sad	grieved|heartbroken
+商量	talk over	talk over
+商品	commodity	commodity|merchandise
+上门	visit	
+稍微	a little	slightly
+少见	rare	rare|seldom seen
+少量	a small amount	small amount|a small amount|small quantity
+少数	few	minority|small number
+少年	juvenile	juvenile|teenager|early youth
+社会	society	society
+摄氏度	degrees Celsius	degrees celsius
+申请	apply for	application
+身份证	identity card	id card|identity card
+甚至	even	even
+生命	life	living being
+生意	business	business
+失败	fail	fail|failure
+失去	lose	lose|forfeit
+失望	disappointed	lose hope|disappointed
+师傅	master worker	master worker|skilled worker
+师生	teachers and students	teacher and pupil|teachers and students
+十分	very	fully|completely
+十字路口	crossroads	
+时间表	schedule	timetable
+实际	practical	actual|practical
+实际上	in fact	in fact|in reality
+实在	honestly	honestly|be honest
+食品	food products	foodstuffs|food products
+食堂	canteen	canteen|cafeteria|mess hall
+食物	food	food|edibles
+使馆	embassy	embassy|legation
+世纪	century	century
+市场	market	bazaar|market|marketplace
+市区	urban district	city proper|urban district
+试题	examination questions	test questions|examination questions
+是否	whether or not	whether or not
+适合	suit	suit|be suitable for
+适应	adapt	adapt|accommodate
+收费	charge	fee|charge
+收入	income	income|revenue|take in
+收拾	put in order	fix|tidy up|put in order
+收听	tune in	tune in
+首都	capital	capital
+首先	first	
+受不了	cannot bear	cannot bear|cannot stand
+受伤	be injured	be injured|be wounded|sustain an injury
+售票员	ticket seller	ticket seller
+熟悉	be familiar with	be familiar with
+暑假	summer vacation	summer vacation
+树林	woods	grove|woods|plantation
+数量	amount	amount|quantity
+数字	number	digit|numerical
+顺便	conveniently	in passing|conveniently
+顺利	smoothly	smoothly|without a hitch
+顺序	order	order|sequence|succession
+说法	statement	statement|formulation|way of saying
+说明	explain	explanation|explain clearly
+说明书	instruction manual	directions|instruction manual
+硕士	master's degree	master's degree|master's holder
+速度	speed	pace|speed|velocity
+塑料	plastic	plastic
+酸奶	yogurt	yogurt|yoghurt
+随便	casual	casual|random|whatever
+随着	along with	along with|in step with
+孙女	granddaughter	granddaughter
+孙子	grandson	grandson
+所有	all	possessions
+抬头	look up	raise one's head
+态度	attitude	attitude
+讨厌	dislike	hate|loathe|dislike|annoying
+特点	characteristic	characteristic|special feature|distinguishing trait
+提出	put forward	put forward|come up with
+提到	mention	mention|bring up|refer to
+提供	provide	offer|provide
+提前	move up	move up|do in advance
+提醒	remind	remind|call attention to
+体检	physical examination	health checkup|physical examination
+体温	temperature	temperature
+体重	weight	weight
+填写	fill in	fill in|fill out
+条件	condition	terms|condition
+听力	hearing	hearing|listening comprehension
+听众	audience	listeners
+停车	park	parking
+停车场	parking lot	car park|parking lot
+停止	stop	stop|cease
+通过	through	through|by means of
+通知	notify	inform|notice|notify|notification
+同时	at the same time	simultaneously
+同样	same	likewise
+童年	childhood	childhood
+头痛	headache	headache|have a headache
+图片	picture	picture|photograph
+推迟	postpone	defer|put off|postpone
+推出	launch	
+袜子	socks	socks|stockings
+外出	go out	
+外套	coat	coat|outerwear
+完全	complete	entirely
+晚餐	supper	supper
+网友	online friend	net friend|online friend
+网址	website address	url|website address
+往往	often	
+危险	dangerous	perilous|dangerous
+卫生	hygiene	hygiene|hygienic|sanitation
+味道	taste	taste|flavor
+温度	temperature	
+文章	essay	essay|article|literary writings
+文字	writing	writing|characters|written language
+污染	pollute	pollute|pollution|contaminate
+无法	unable	unable|have no way
+无论	no matter	whether
+午餐	lunch	
+误会	misunderstand	misjudge|misunderstand|misunderstanding
+西部	western part	western part
+西红柿	tomato	tomato
+吸引	attract	draw|attract|appeal to
+细心	careful	meticulous
+下降	descend	drop|descend
+鲜花	fresh flowers	fresh flowers
+现金	cash	cash|ready money
+现有	existing	existing|have on hand|presently available
+线上	online	online
+线下	offline	in real life|brick-and-mortar
+羡慕	envy	envy
+相比	compared with	compared with
+相反	opposite	contrary
+相互	each other	one another
+相同	identical	identical
+详细	detailed	detailed|in detail
+消息	news	message
+小吃	snack	snack|refreshments|local delicacies
+小伙子	young man	lad|fellow|young man
+小说	novel	novel|fiction
+小组	group	group|panel
+笑话	joke	laugh at
+效果	effect	effect|effectiveness
+心情	mood	mood|frame of mind
+辛苦	hard	toilsome|exhausting
+信号	signal	signal
+信息	information	information
+信心	confidence	faith|confidence
+兴奋	excited	stimulated
+幸福	happy	blessed|happiness
+性别	gender	sex|gender
+性格	nature	temperament
+兄弟	brothers	brothers|fraternal
+修理	repair	mend|repair
+许多	many	
+学费	tuition	tuition|school fees
+学院	college	academy|college|faculty|institute
+压力	pressure	strain|stress|pressure
+牙膏	toothpaste	toothpaste
+亚洲	Asia	asia|asian continent|the asian continent
+严格	strict	strict|rigorous|stringent
+严重	grave	grave|critical
+研究	research	research
+研究生	postgraduate	postgraduate|graduate student
+眼镜	spectacles	glasses|spectacles
+眼前	before one's eyes	before one's eyes
+演唱	sing	
+演出	perform	
+演员	actor	actor|actress
+阳光	sunlight	sunlight|sunshine
+养成	cultivate	foster|cultivate
+样子	appearance	appearance
+邀请	invite	invitation
+要是	if	
+钥匙	key	
+也许	perhaps	perhaps
+叶子	leaf	leaf|leaves|foliage
+夜晚	night	nighttime
+一切	everything	everything
+一生	lifetime	lifetime
+以内	within	within
+艺术	art	art|artistic
+意见	opinion	opinion|objection|differing opinion
+因此	therefore	hence|therefore
+引起	cause	give rise to
+印象	impression	impress|impression
+赢得	win	win|earn
+应聘	apply for a job	
+永远	forever	forever|perpetual
+勇敢	brave	brave|courageous
+用来	so as to use for	be used for
+用于	be used in	serve as|be used in
+优点	merit	merit|virtue|strong point
+优秀	outstanding	excellent|outstanding
+幽默	humorous	humor|humorous
+尤其	especially	especially|most of all|particularly
+由于	due to	due to|owing to
+游玩	go sightseeing	amuse oneself|go sightseeing
+友好	friendly	amicable|friendly
+友情	friendship	friendship|friendly feelings
+友谊	friendship	
+有效	effective	valid|effective|be in effect
+有着	have	
+于是	thereupon	thereupon|as a result|consequently
+愉快	happy	cheerful|pleasant
+语法	grammar	syntax|grammar
+预习	preview	preview
+原来	originally	
+原谅	forgive	excuse|pardon|forgive
+远离	keep away from	be far from|keep away from
+院长	dean	dean
+院子	courtyard	yard|courtyard|enclosed ground
+约会	appointment	appointment|make a date
+月饼	moon cake	moon cake
+月份	month	
+阅读	read	reading
+允许	permit	allow|permit|permission
+杂志	magazine	journal|magazine|periodical
+再次	once again	once again|second time|a second time|one more time
+再说	then we'll see	say again|what's more|then we'll see
+暂时	temporary	temporary|provisional
+暂停	suspend	pause|suspend
+早餐	breakfast	morning meal
+早晨	early morning	early morning
+责任	responsibility	responsibility
+增加	increase	add|increase
+增长	grow	grow
+招聘	recruit	recruit|advertise for
+着火	catch fire	be on fire|catch fire
+真正	true	genuine
+整个	whole	total
+整理	put in order	
+正常	normal	normal|be normal
+正好	just in time	by chance|just in time
+正确	correct	proper
+正式	formal	formal
+证件	papers	papers|credentials
+证明	prove	proof|prove|testimony
+之后	after	later on
+之间	between	among|inter|between
+之前	before	ago|prior to
+之中	in	amid
+支持	support	support|hold out|give support to
+支付	pay	pay|pay out
+知识	knowledge	know-how|knowledge|intellectual work
+直接	direct	direct|straight|directness
+值得	be worth	deserve|be worth|be worthy of
+职业	occupation	vocation|occupation|profession|professional
+植物	plant	plant|botanical|vegetation
+纸巾	paper tissue	napkin|paper tissue
+指出	point out	affirm|point out
+至少	at least	minimum|at least|say the least
+质量	quality	mass|quality
+中餐	Chinese food	midday meal|chinese food|chinese meal
+中年	middle age	middle age
+重点	key point	emphasis|key point|focal point
+重视	attach importance to	think highly of|attach importance to
+周围	surroundings	surroundings
+祝贺	congratulate	congratulate|congratulation
+著名	famous	noted|renowned|celebrated
+专门	specially	dedicated|specially|specially for
+专业	specialized	specialized
+转发	forward	forward
+转机	change planes	transit|change planes
+准确	accurate	exact|accurate
+准时	punctual	punctual|on schedule
+资料	material	files|particulars
+仔细	careful	carefulness
+自然	natural	natural
+自习	study by oneself	self-study|study by oneself
+自信	self-confident	self-confident|believe in oneself
+自学	study on one's own	teach oneself
+最终	final	final|eventual|ultimate|in the end
+尊重	esteem	esteem
+左右	approximately	or so
+作家	writer	writer
+作品	works	opus|works|production
+作为	as	take for
+作文	write a composition	composition|write a composition
+作用	effect	act on
+作者	author	author
+座位	seat	seat
+做法	way of doing things	
+做梦	dream	daydream|have a dream
+哎呀	oops	oops|oh dear
+爱护	cherish	cherish
+安全带	seat belt	seat belt|safety belt
+安慰	comfort	comfort|consolation
+熬夜	stay up late	stay up late
+把握	grasp	grasp|assurance|certainty
+半夜	middle of the night	midnight
+包裹	package	parcel|package|wrap up
+包含	contain	contain
+包括	include	include|consist of
+包装	pack	pack|packing
+宝贝	treasure	darling|treasure
+宝贵	precious	precious
+保安	security guard	security guard|provide security
+保持	keep	keep
+保留	retain	retain
+保险	insurance	insurance
+报到	check in	report for duty
+报道	report	news report
+报告	report	
+报警	call the police	give an alarm|call the police
+抱怨	complain	grumble|complain
+背后	behind	behind the scenes
+背景	background	context|backdrop|background
+被子	quilt	quilt|comforter
+本地	local	local|this locality
+本领	skill	skill
+本人	I	myself|person himself
+本质	essence	essence|innate character
+比分	score	
+比例	proportion	ratio|proportion
+比喻	metaphor	liken|simile|metaphor
+彼此	each other	
+必然	inevitable	necessity|inevitable
+必需	essential	essential|indispensable
+必要	necessary	necessary
+毕竟	after all	after all
+避免	avoid	avert|avoid
+变动	change	alteration
+便利	convenient	facilitate
+标题	title	title|heading|headline
+标志	sign	sign
+表达	express	convey
+表面	surface	surface
+表情	expression	expression|facial expression
+病房	hospital ward	sickroom|hospital ward
+病情	state of an illness	patient's condition
+拨打	dial	dial
+玻璃	glass	glass
+博物馆	museum	museum
+补充	replenish	replenish|supplement
+不得了	terribly	terribly|desperately
+不符	not accord with	not conform to|not accord with
+不利	unfavorable	unfavorable|disadvantageous
+不良	bad	unhealthy
+不然	otherwise	if not
+不幸	unfortunate	sadness|misfortune|unfortunate
+不要紧	it doesn't matter	unimportant|it doesn't matter
+不足	insufficient	insufficient
+步行	walk	
+裁判	referee	referee
+采访	interview	
+采取	adopt	adopt
+采用	adopt	employ
+彩色	color	multicolored
+参考	consult	consult|reference
+参与	participate in	participate in
+操作	operate	operate
+曾经	once	formerly
+叉子	fork	fork
+差别	difference	disparity
+差距	gap	gap
+产业	industry	industry
+长度	length	length
+长久	long-lasting	permanent|protracted|long-lasting
+长期	long-term	long-term
+长途	long-distance	long haul|long-distance
+长远	long-range	long-range
+尝试	attempt	attempt
+常识	common sense	common sense|general knowledge
+场所	place	venue
+超出	go beyond	go beyond
+超级	super-	super|ultra
+超速	speed	
+车祸	traffic accident	car crash|traffic accident
+车库	garage	garage
+车辆	vehicles	vehicles|rolling stock
+车厢	carriage	carriage
+车主	car owner	car owner|vehicle owner
+彻底	thorough	thorough|thoroughly
+沉默	silent	silent|silence|fall silent
+称为	be called	
+称赞	praise	acclaim|commend
+成本	cost	production cost
+成分	component	component|ingredient
+成果	result	
+成就	achievement	achievement|accomplishment
+成立	be founded	be founded|be established
+成年	grow up	grow up|come of age
+成人	adult	become adult
+成熟	ripe	ripe|ripen|mature
+成员	member	
+成长	grow	growth
+承担	bear	bear
+承认	admit	admit|acknowledge
+承受	bear	endure
+程度	degree	degree|extent
+持续	last	sustained
+翅膀	wing	wing
+充电	charge	recharge oneself
+充分	full	full|ample
+充满	be full of	be full of|be filled with
+充足	sufficient	adequate|sufficient
+虫子	insect	bug|worm|insect
+重复	repeat	repeat|repetition
+宠物	pet	pet
+出版	publish	
+出色	outstanding	remarkable
+出售	sell	put on sale
+出席	attend	attend
+出自	come from	
+初级	elementary	junior|primary|elementary
+处理	handle	dispose of
+处于	be in	be in|be situated in
+传播	spread	spread|disseminate|transmission
+传递	transmit	transmit
+传说	legend	legend
+传统	tradition	tradition|traditional|conventional
+床单	bed sheet	sheet|bed sheet
+创新	innovate	innovate|innovation
+创造	create	create
+创作	create	creative work
+词汇	vocabulary	words and expressions
+辞职	resign	resign|quit one's job
+此后	after this	hereafter|after this
+此时	at this moment	at this moment
+刺激	stimulate	exciting|stimulus|stimulate
+从不	never	never
+从而	thus	thus|thereby|so as to
+从前	before	
+从事	engage in	work in|engage in|go in for
+促进	promote	boost|promote
+促使	cause	impel|spur on
+存放	deposit	deposit
+存款	deposit money	bank savings|deposit money
+存在	exist	exist|existence
+措施	measure	measure|countermeasure
+达成	reach	
+打扮	dress up	make up|dress up|dress and adornment
+打包	pack	wrap|bundle
+打断	interrupt	cut short|interrupt
+打破	break	break|smash|shatter
+打听	ask about	scout|ask about
+大胆	bold	bold|daring|audacious
+大多	mostly	mostly|greater part
+大会	general meeting	assembly|conference|general meeting
+大力	vigorously	strongly|vigorously|energetically
+大米	rice	
+大脑	brain	brain|cerebrum
+大厦	mansion	mansion|large building
+大事	great event	big affair|great event|major issue
+大象	elephant	elephant
+大型	large-scale	large-scale|large-sized
+大爷	uncle	
+大众	public	volkswagen
+代表	representative	delegate|represent|on behalf of|representative
+代替	replace	replace|substitute for
+待遇	treatment	treatment|remuneration|pay and conditions
+担任	hold	take on
+单独	alone	alone|by oneself|on one's own
+单元	unit	unit|module|entrance block
+胆小	timid	timid|cowardly|easily frightened
+当地	local	in the locality|place in question
+当年	in those years	in those years|that very year
+当前	current	current
+当中	in	
+当成	treat as	view as|treat as
+当作	treat as	
+导致	lead to	lead to|result in
+到达	arrive	
+到期	expire	be due|expire|fall due
+道理	reason	argument|justification
+灯光	stage lighting	stage lighting
+登记	register	
+等待	wait for	await|wait for|expectation
+等候	wait	
+等于	equal	equal|amount to|be equivalent to
+低头	bow one's head	yield|bow one's head|lower one's head
+的确	indeed	
+敌人	enemy	foe|enemy
+地理	geography	geography
+地面	floor	floor|ground|earth's surface
+地区	area	area|district
+地位	position	status|position|standing
+地下	underground	underground|subterranean
+地震	earthquake	earthquake
+点心	dim sum	pastry|dim sum|light refreshments
+电池	battery	battery|storage battery
+电动	electric	electric|motor-driven|battery-operated
+电器	electrical appliance	electric goods|electrical appliance
+电视台	television station	television station
+定期	regular	regular|fixed-term|at regular intervals
+丢失	lose	mislay
+动画	animation	cartoon|animation
+动人	moving	appealing
+动手	set to work	touch|get started|set to work
+豆腐	tofu	tofu|bean curd
+独立	independent	independent|be independent
+独特	unique	unique|distinctive
+独自	alone	solitary
+短期	short-term	short-term
+队伍	ranks	line|ranks|troops|contingent
+对比	contrast	contrast
+对待	treat	treat
+对手	opponent	opponent|adversary|competitor
+对象	target	target
+二手	secondhand	secondhand|second-hand
+发表	publish	
+发达	developed	developed|flourishing
+发明	invent	invent|invention
+发起	initiate	sponsor|initiate
+发言	speak	
+发音	pronunciation	pronounce|pronunciation
+罚款	fine	penalty
+法院	court of law	tribunal|court of law
+番茄	tomato	
+繁荣	prosperous	booming|prosperous|make prosper
+反而	on the contrary	instead|but actually|on the contrary
+反复	repeatedly	reverse|repeatedly|over and over
+反应	reaction	react|reaction|response
+反映	reflect	reflect
+反正	anyway	anyway|in any case|all the same
+返回	return	send back
+范围	scope	range|scope|limits
+方案	plan	scheme|proposal
+防止	prevent	prevent|guard against|take precautions
+房屋	buildings	houses|housing|buildings
+仿佛	as if	as if|as though|seem alike
+访问	visit	
+飞行	fly	flight
+飞行员	pilot	pilot|aviator
+非洲	Africa	africa
+分别	part	leave each other
+分布	distribute	dispersed|distribute|distribution
+分类	classify	classify|sort out|classification
+分离	separate	separation
+分配	distribute	assign|allocate
+分手	break up	break up|part ways
+分析	analyze	analyze|analysis
+分享	share	share
+奋斗	struggle	strive|struggle
+风格	style	style|distinctive features
+风险	risk	risk|hazard
+疯狂	crazy	crazy|frenzied
+否定	negate	negate
+否认	deny	deny|repudiate
+夫妇	husband and wife	
+服装	dress	dress|attire|costume|clothing
+付出	pay	expend|put in
+负担	burden	load|burden|encumbrance
+妇女	woman	women
+富有	rich	rich in|abound in
+改革	reform	reform|reformation
+改进	improve on	improve on|improvement|make better
+改善	improve	improve|ameliorate
+改天	some other day	another day|some other day
+改正	correct	amend|put right
+概念	concept	concept|conception
+刚好	just right	just right|just enough|by good luck
+高大	tall and big	lofty|tall and big
+高档	top-grade	upscale|top-grade|high-quality
+高度	height	highly|altitude
+高级	senior	senior|high-grade|high-level
+告别	take leave	part from|take leave|bid farewell to
+歌词	lyrics	lyrics
+歌曲	song	song|melody
+格外	especially	all the more|exceptionally
+个别	individual	very few|individual|exceptional case
+个人	individual	private
+个性	personality	personality|individuality|individual character
+各自	each	respectively
+根本	root	root|at all
+更换	replace	swap
+工程	engineering	engineering
+工程师	engineer	engineer
+工具	tool	tool
+工业	industry	industrial
+公布	make public	make public
+公平	fair	fair|equitable|impartial
+公务员	civil servant	civil servant|public servant
+公寓	apartment	flat|apartment
+恭喜	congratulate	congratulations
+共享	share	shared|enjoy together
+贡献	contribute	contribute|contribution
+沟通	communicate	link up|communicate
+构成	constitute	constitute
+古代	ancient times	antiquity|ancient times
+古老	ancient	age-old|ancient
+鼓掌	applaud	clap|applaud
+固定	fixed	fixed
+故乡	native place	
+关闭	close	shut
+观察	observe	observe|observation
+观点	point of view	viewpoint|standpoint|point of view
+观念	idea	notion
+冠军	champion	champion|first place|championship
+光临	grace with one's presence	patronize
+光明	light	radiance|promising
+光线	light	ray|beam
+广场	square	plaza|square|public square
+广泛	extensive	extensive|wide-ranging
+规律	rule	rule|regular pattern
+规模	scale	scale|dimensions
+规则	rule	rules
+柜子	cabinet	cabinet|cupboard|wardrobe
+果然	as expected	as expected|sure enough
+过度	excessive	undue|overly|excessive
+过分	excessive	over the top
+过敏	be allergic	allergy|be allergic
+过期	be overdue	be overdue|have expired
+过于	too	excessively
+海关	customs	customs|customhouse
+海外	overseas	abroad|overseas
+海鲜	seafood	seafood
+含量	content	amount contained
+含有	contain	harbor
+行业	industry	sector
+好运	good luck	good luck|good fortune
+好奇	curious	curious|curiosity|inquisitive
+合法	lawful	lawful|legitimate
+合理	rational	rational|reasonable
+合同	contract	contract
+合影	take a group photo	group photo
+合作	cooperate	cooperate|collaborate|cooperation
+河流	river	
+猴子	monkey	monkey
+后果	consequence	aftermath|consequence
+呼吸	breathe	breath|breathe|respiration
+忽视	ignore	ignore|neglect|overlook
+蝴蝶	butterfly	butterfly
+互动	interact	interact|interactive
+户外	outdoor	outdoor|open air
+花费	spend	spend
+化学	chemistry	chemical|chemistry
+画面	frame	frame|tableau
+话题	topic	topic|subject
+环节	link	segment|key part
+缓解	ease	ease|ease up|relieve
+缓慢	slow	sluggish|unhurried
+黄瓜	cucumber	cucumber
+黄金	gold	gold|prime|golden
+灰色	grey	grey
+恢复	recover	regain|recover|restore
+回收	recycle	reclaim|recycle
+婚礼	wedding	wedding|wedding ceremony
+伙伴	partner	pal|comrade|partner
+或是	or	
+或许	perhaps	possibly
+货物	goods	cargo|goods
+机构	organization	organ|institution|organization
+机器	machine	machine|apparatus
+机器人	robot	robot|automaton
+肌肉	muscle	brawn|muscle
+激烈	intense	keen|acute|intense
+及格	pass a test	pass a test
+极其	extremely	utterly|exceedingly
+即将	soon	about to
+急需	need urgently	urgent need|need urgently
+急诊	emergency	emergency|emergency call
+疾病	disease	disease|illness|sickness
+集合	gather	gather|muster|assemble
+集体	collective	collective
+集中	concentrate	centralize|concentrate|concentrated
+计算	calculate	calculate|computation
+计算机	computer	
+记录	record	record|minutes
+记忆	remember	recollection
+记载	record	
+纪录	record	documentary film
+纪念	commemorate	souvenir|commemorate
+纪念日	anniversary	anniversary|commemoration day
+技能	technical ability	technical ability
+季度	quarter	quarter
+加工	process	machining|processing
+加热	heat	heat
+加速	speed up	accelerate|acceleration
+家务	household duties	chores|housework|household duties
+嘉宾	guest of honor	guest of honor|distinguished guest
+假如	if	supposing
+价值	value	value|worth
+驾驶	drive	steer
+驾照	driving license	driving license|driver's license
+坚强	strong	strong|staunch
+艰苦	hard	tough|arduous|strenuous
+减肥	lose weight	slim down|lose weight
+剪刀	scissors	shears|clippers|scissors
+简历	resume	resume|curriculum vitae
+简直	simply	simply|practically
+建设	build	construction
+建造	build	
+建筑	build	architecture
+渐渐	gradually	slowly|gradually|little by little
+将近	close to	close to
+讲话	speech	
+讲述	tell	relate
+讲座	lecture	lecture|course of lectures
+奖励	reward	award|reward|encourage and reward
+交换	exchange	commute
+交往	associate with	associate with
+交易	deal	deal|transaction
+角度	angle	angle
+脚步	footstep	footstep
+阶段	stage	phase|stage
+接触	come into contact with	be exposed to
+接待	receive	
+接近	be close to	draw near|be close to
+接收	receive	
+节省	economize	economize|use frugally
+结构	structure	structure
+结合	combine	combine|integrate
+结论	conclusion	verdict|conclusion
+今日	today	
+尽快	as quickly as possible	
+尽量	best of one's ability	
+紧急	urgent	urgent|emergent|pressing
+紧密	close	tight|intimate
+谨慎	careful	prudent|cautious
+尽力	try one's best	try one's best|do one's utmost
+进步	progress	
+进口	import	import|imported
+进一步	one step further	furthermore|one step further
+近期	recent	recent|near-term
+经典	classic	classic|scriptures
+经营	manage	
+惊喜	pleasant surprise	nice surprise|a nice surprise|happily surprised|pleasant surprise
+精力	energy	vigor|energy
+精神	spirit	vim|spirit
+酒吧	bar	bar|pub|saloon
+救护车	ambulance	ambulance
+居民	resident	resident|inhabitant|inhabitants
+居然	unexpectedly	
+居住	live	reside|inhabit
+橘子	tangerine	tangerine|mandarin orange
+巨大	huge	huge|enormous|gigantic|tremendous
+具备	have	be equipped with
+具体	concrete	concrete
+具有	have	be provided with
+剧场	theater	
+据说	it is said	they say|it is said|reportedly
+决赛	finals	finals|final match
+决心	determination	resolution|be determined|determination
+角色	role	role
+绝对	absolute	absolute|absolutely
+开放	open	be open
+开通	open	open-minded|remove obstacles
+开业	start business	start business|open for business
+开展	launch	
+看望	call on	call on
+看作	regard as	see as|regard as|look upon as
+靠近	be near	be near
+可靠	reliable	reliable|dependable|trustworthy
+可怕	frightful	dreadful|fearsome|frightful
+克服	surmount	conquer|surmount
+客观	objective	objective|impersonal|objectivity
+空间	space	space|unoccupied place
+空中	in the air	aerial|in the air
+控制	control	control|dominate
+口袋	pocket	pocket
+口味	taste	flavor preference
+昆虫	insect	
+扩大	expand	expand|broaden
+来源	source	origin|source
+劳动	work	labor|manual labor
+老百姓	ordinary people	folk|common people|ordinary people
+老板	boss	boss|owner|shopkeeper
+老公	husband	
+老婆	wife	
+姥姥	grandmother	
+乐观	optimistic	hopeful|sanguine|optimistic
+乐趣	delight	delight|pleasure
+泪水	tears	tears|teardrops
+类似	similar	similar|analogous|be similar
+类型	type	type|category
+厘米	centimeter	centimeter
+离婚	divorce	divorce|be divorced
+离职	leave one's job	leave one's job
+里头	inside	
+理论	theory	theory|theorize|theoretical
+理由	reason	
+力量	strength	
+立即	immediately	instantly|immediately
+立刻	immediately	right away
+利润	profit	profit|earnings
+利益	benefit	
+利用	make use of	exploit|make use of|take advantage of
+连接	connect	connect
+连续	continuous	in a row|continuous|consecutive|be continuous
+联合	unite	unite|united|be allied to
+脸色	complexion	complexion
+恋爱	be in love	be in love
+良好	good	
+粮食	grain	grain|cereals
+了不起	amazing	amazing|extraordinary
+列车	train	railway train
+临时	temporary	
+灵活	nimble	agile|nimble|elastic|flexible
+领带	necktie	tie|cravat|necktie
+领导	lead	lead|leadership|exercise leadership
+领先	be in the lead	
+领域	domain	realm|domain|sphere|territory
+浏览	skim	skim|browse|look through
+留言	leave a message	comments|leave word|leave a message
+流传	spread	hand down
+流感	flu	flu|influenza
+陆地	land	dry land|land mass
+录取	admit	
+录音	record	recording
+路线	route	route|itinerary
+论文	paper	thesis|dissertation|discuss a thesis
+逻辑	logic	logic|logical|be logical
+买卖	business deal	business deal|buying and selling
+满足	satisfy	satisfy
+忙碌	busy	busily occupied
+毛病	fault	fault
+矛盾	contradictory	contradict|contradiction|contradictory
+玫瑰	rose	rose|rugosa rose
+媒体	media	media|mass media
+美术	art	drawing|painting
+美味	delicacy	dainty|delicacy|delicious food
+魅力	charm	charm|glamour
+门诊	outpatient	outpatient|outpatient department|give outpatient service
+迷路	lose one's way	get lost|lose one's way
+秘密	secret	secret|confidential|keep sth secret
+秘书	secretary	secretary
+密切	close	nurture
+面积	area	acreage
+面临	be confronted with	be confronted with
+面向	face	turn toward
+描述	describe	describe|description
+敏感	sensitive	sensitive|susceptible
+名称	name	appellation|designation
+名牌	famous brand	nameplate|brand-name|famous brand
+名片	business card	calling card|business card
+明确	clear	specify|explicit|make definite
+明显	clear	obvious
+明星	star	luminary
+命运	fate	lot|fate|destiny
+模糊	vague	blur|fuzzy|vague|blurred|obscure|indistinct
+模式	mode	mode
+陌生	strange	stranger|unfamiliar
+木头	wood	log|wood
+目光	gaze	gaze|sight
+哪怕	even if	
+男子	man	
+难得	rare	seldom|rare and valuable
+难度	degree of difficulty	degree of difficulty
+难以	hard to	hard to|difficult to|hard to imagine
+闹钟	alarm clock	alarm clock
+内部	internal	internal
+年代	age	decade
+年纪	age	
+牛仔裤	jeans	jeans
+农民	farmer	farmer|peasant
+农业	agriculture	farming|agriculture
+女子	woman	
+欧洲	Europe	europe
+偶然	accidental	accidental
+拍摄	film	film
+排列	arrange	
+跑道	track	track|runway
+陪伴	accompany	accompany|keep someone company
+培训	train	training|give training
+培养	cultivate	
+配合	cooperate	work together with
+碰见	run into	run into|meet by chance
+批准	approve	approve|authorize
+品牌	brand	
+品质	quality	
+品种	variety	variety
+聘请	hire	hire|engage
+平安	safe and sound	peaceful|safe and sound
+平衡	balance	balance|balanced
+平静	calm	
+平均	average	average|equally
+平台	platform	platform
+评价	evaluate	comment|evaluate|evaluation
+凭借	rely on	rely on
+破坏	destroy	spoil|destroy
+期待	look forward to	anticipation|look forward to
+期间	period	during|period
+其余	rest	
+奇迹	miracle	wonder|miracle
+企业	enterprise	enterprise
+气球	balloon	balloon
+汽油	gasoline	petrol|gasoline
+签名	sign one's name	signature|sign one's name
+签字	sign	
+前进	advance	advance|move forward
+前来	come	
+前途	future	prospects
+前往	go to	go to|head for
+强大	strong	
+强调	emphasize	emphasize
+强度	intensity	intensity
+强烈	strong	vehement
+抢救	rescue	rescue|give emergency treatment
+悄悄	quietly	quietly|on the sly
+亲爱	dear	dear
+亲切	kind	kind|amiable|cordial
+亲人	family members	dear ones
+亲自	personally	in person|personally
+轻易	easily	easily|rashly|lightly
+情感	emotion	sentiment
+情景	scene	scene
+情绪	mood	
+请求	request	ask for|request
+区域	region	zone|region
+趋势	trend	trend
+去世	pass away	pass away
+权利	right	rights
+全力	with all one's strength	full strength
+全面	comprehensive	all-round|comprehensive
+全体	all	
+全新	brand-new	brand-new|completely new
+缺乏	lack	
+确保	ensure	ensure
+确定	certain	
+确认	confirm	confirm
+群体	group	
+燃烧	burn	burn|combust
+热爱	love deeply	love deeply|be devoted to
+热量	heat	calories
+热烈	warm	fervent
+热心	warmhearted	warmhearted|eager to help
+人才	talented person	talented person
+人工	artificial	man-made|artificial
+人口	population	population
+人类	humankind	humanity|humankind|human race
+人力	manpower	manpower|labor force
+人民	people	
+人群	crowd	crowd
+人体	human body	human body
+人物	person	
+日历	calendar	calendar
+如此	so	in this way
+如何	how	
+如今	nowadays	nowadays|these days
+如同	be like	be like|be similar to
+如下	as follows	as follows
+赛场	competition venue	arena|competition venue
+色彩	color	coloration
+沙漠	desert	desert
+沙子	sand	sand
+善良	kind-hearted	kind-hearted
+善于	be good at	be good at
+擅长	be good at	excel in
+伤害	hurt	hurt|injure
+商人	businessman	trader|merchant|businessman
+商务	business affairs	business affairs
+商业	commerce	commerce
+上升	rise	rise
+上下	approximately	up and down|top and bottom
+烧烤	barbecue	barbecue|barbecued food
+舍不得	hate to part with	
+设备	equipment	equipment
+设立	establish	
+设施	facilities	facilities|installations
+设置	set up	set up|configure
+社区	community	community|residential area
+摄影	take photographs	photography|take photographs
+身材	figure	figure
+身份	identity	identity
+深度	depth	depth|in-depth
+深刻	deep	deep|profound|penetrating
+深入	go deep into	go deep into
+神话	myth	myth|mythology
+神秘	mysterious	mystical|mysterious
+生产	produce	
+生存	survive	survive
+生动	vivid	vivid
+生物	organism	biology|organism|living thing
+生长	grow	
+胜利	win	victory
+失眠	lose sleep	lose sleep|suffer from insomnia
+失误	make a mistake	slip|make a mistake
+失业	lose one's job	unemployment|lose one's job
+诗人	poet	poet
+石头	stone	rock|stone
+时常	often	
+时代	era	era|times
+时刻	moment	
+时期	period	
+实践	practice	
+实力	strength	actual strength
+实施	implement	implement|put into effect
+实习	intern	intern|internship|do fieldwork
+实现	realize	realize|come true
+实行	put into practice	enforce|put into practice
+实验	experiment	experiment
+实验室	laboratory	lab|laboratory
+使得	make	enable
+始终	from beginning to end	throughout
+市民	city resident	townspeople|city resident
+事故	accident	mishap|accident
+事件	event	event|incident
+事实	fact	fact
+事物	thing	
+事先	beforehand	beforehand
+事业	career	career|undertaking
+试验	test	trial
+视为	regard as	
+适当	suitable	
+适用	applicable	applicable|suitable for use
+收获	harvest	gains|harvest
+收集	collect	collect
+收看	watch	
+手段	means	means
+手工	handwork	handmade|handwork|manual work
+手术	operation	operation|operate on
+手套	gloves	gloves|mittens
+手续	procedures	procedures|formalities
+手指	finger	toe|finger
+书房	study	study room
+舒适	comfortable	cozy
+蔬菜	vegetables	greens|vegetables
+熟练	skilled	skilled|practiced|proficient
+熟人	acquaintance	acquaintance|someone you know
+属于	belong to	belong to|be part of
+树木	trees	trees
+双方	both sides	both sides|two parties
+睡眠	sleep	
+说不定	perhaps	who knows
+说服	persuade	convince|persuade
+私人	personal	personal
+思考	think	ponder
+思维	thought	thought|thinking|mode of thought
+思想	thought	ideology
+四处	everywhere	all around|in all directions
+四周	around	on all sides
+似乎	as if	
+宿舍	dormitory	dormitory|living quarters
+随后	afterwards	afterwards|soon after
+随时	at any time	at any time
+随意	at will	at will|as one pleases
+损害	harm	impair
+损失	lose	loss
+缩小	shrink	narrow|shrink
+他人	another person	another person
+台阶	steps	steps|stair steps
+太太	Mrs	mrs|married woman
+谈话	talk	have a talk|conversation
+特色	characteristic	distinctive feature
+特殊	special	
+特有	peculiar to	unique to|peculiar to
+特征	characteristic	trait
+疼痛	pain	ache|pain|painful
+提交	submit	submit|hand in
+提起	mention	
+提升	raise	elevate
+提问	ask questions	ask questions
+题目	topic	
+体会	realize	
+体力	physical strength	stamina|physical strength
+体现	embody	embody|give expression to
+天空	sky	
+天上	in the sky	in the sky
+甜品	dessert	sweets|dessert
+挑选	choose	pick out
+调皮	naughty	naughty|mischievous
+调整	adjust	adjust|modify
+挑战	challenge	challenge
+铁路	railway	railway|railroad
+停留	stay	
+通常	usually	generally
+通行	pass through	move along|pass through
+同情	sympathize	pity|sympathy|sympathize
+同一	same	
+统计	count	count|add up|statistics
+统一	unify	unify|unified|centralized
+痛苦	pain	miserable|suffering
+投入	put into	put into|investment|devote oneself to
+突出	highlight	highlight|prominent|stand out
+图书	books	books
+土地	land	soil
+土豆	potato	potato
+兔子	rabbit	hare|rabbit
+团队	team	
+推动	push forward	push forward
+推广	popularize	popularize
+推荐	recommend	recommend|recommendation
+推进	push forward	
+退休	retire	retire|retirement
+拖鞋	slippers	slippers
+外部	outside	exterior|external part
+外公	grandfather	
+外婆	grandmother	
+外形	appearance	external form
+完美	perfect	perfect|flawless
+完善	perfect	
+完整	complete	intact
+玩具	toy	toy|plaything
+万一	just in case	in case of|eventuality|just in case
+危害	harm	endanger
+威胁	threaten	threat|threaten
+微笑	smile	
+违法	break the law	illegal|break the law
+违反	violate	breach|violate|go against
+围巾	scarf	scarf|muffler
+围绕	revolve around	center on|go around|revolve around
+唯一	only	sole
+维持	keep	
+维修	maintain	maintain
+伟大	great	grand|mighty
+尾巴	tail	tail
+未来	future	coming
+位于	be located at	situate|be located at
+位置	position	
+温暖	warm	warmth
+文学	literature	literature
+稳定	stable	stable|steady|stabilize
+卧室	bedroom	bedroom
+握手	shake hands	shake hands
+无关	have nothing to do with	irrelevant
+无数	countless	countless|innumerable
+无限	unlimited	infinite|boundless|unlimited
+无效	invalid	invalid|ineffective|of no effect
+武术	martial arts	wushu|martial arts
+舞蹈	dance	dancing
+舞台	stage	
+物理	physics	physics
+物品	goods	items
+物质	substance	substance
+西装	Western-style suit	western-style suit
+吸管	drinking straw	drinking straw
+吸收	absorb	absorb|assimilate
+戏剧	drama	drama
+细节	detail	detail
+先进	advanced	advanced|progressive
+显得	appear	
+显然	evident	clearly|evident
+显示	show	display
+现场	scene	
+现代	modern	modern|modern times
+现实	reality	reality|realistic
+现象	phenomenon	phenomenon
+现状	present situation	status quo|present situation
+限制	limit	limit|restrict|limitation|restriction
+线路	route	circuit
+乡村	village	village
+相处	get along with	get along with
+相当	be equal to	rather|equivalent|be equal to
+相对	relatively	
+相关	related	related|relevant|connected|be linked with
+相似	similar	resembling
+享受	enjoy	enjoy|enjoyment|enjoy oneself
+想念	miss	
+想象	imagine	imagine|imagination
+向上	upward	upward|aim high
+象征	symbolize	stand for|symbolize
+消费	consume	consume|consumption
+消化	digest	digest|digestion
+消极	negative	passive|negative
+消失	disappear	vanish|disappear
+销量	sales volume	sales|sales volume
+销售	sell	
+小姐	young lady	young lady
+小型	small	miniature|small-sized
+效率	efficiency	efficiency
+协议	agreement	agreement|reach an agreement
+写作	write	
+心理	psychology	mental|mentality|psychology
+心态	state of mind	mindset|state of mind
+欣赏	appreciate	appreciate
+新郎	bridegroom	groom|bridegroom
+新娘	bride	bride
+新人	newlyweds	newcomer|newlyweds|new member
+新型	new type	new type|new model
+信封	envelope	envelope
+信任	trust	trust|have confidence in
+信用	credit	credit|trustworthiness
+行程	route	
+行动	act	act|take action
+行驶	drive	
+行为	behavior	behavior
+行走	walk	
+形成	form	form|take shape|come into being
+形容	describe	
+形式	form	formality
+形势	situation	
+形象	image	image
+形状	shape	shape
+幸运	lucky	lucky|fortunate
+性质	nature	
+休闲	leisure	leisure
+修改	revise	revise
+修建	build	
+宣布	announce	declare|announce
+宣传	publicize	publicity|publicize
+选手	player	player|contestant
+学术	academic	academic|learning
+学者	scholar	scholar
+寻找	look for	
+询问	ask about	
+训练	train	
+迅速	rapid	rapid|swift
+鸭子	duck	duck
+牙齿	tooth	teeth|tooth
+延长	lengthen	prolong|lengthen
+严肃	serious	solemn|serious
+研发	research and develop	research and develop
+眼泪	tears	
+演讲	give a speech	give a speech
+阳台	balcony	balcony
+药品	medicines	drugs|medicines
+药物	medicine	drug
+要不	otherwise	
+业务	business	professional work
+业余	spare-time	amateur|after work|spare-time
+夜间	at night	at night
+一次性	one-time	one-time|disposable|single-use
+一代	a generation	generation|a generation|one generation
+一旦	once	
+一路	all the way	all the way|along the way
+一致	consistent	unanimous|consistent|in agreement
+医疗	medical treatment	medical care|medical treatment
+医学	medical science	medical science
+依据	basis	basis
+依靠	rely on	depend on
+依然	still	as before
+移动	move	move|shift
+遗憾	regret	a pity|regrettable
+疑问	question	
+以及	as well as	as well as
+以来	since	
+义务	duty	duty|voluntary|obligation|free of charge
+意识	consciousness	awareness|be aware of|consciousness
+意外	unexpected	unexpected
+意味着	mean	mean|signify
+意义	meaning	significance
+因素	factor	factor
+音量	volume	volume
+饮食	food and drink	diet|food and drink
+印刷	print	printing
+应当	should	
+迎接	welcome	
+营养	nutrition	nutrition|nourishment
+营业	do business	do business
+影片	film	
+应对	deal with	deal with|respond to
+应用	apply	apply|applied
+拥抱	hug	hug|embrace
+拥有	possess	possess
+勇气	courage	courage
+用力	use force	use force|exert effort
+用品	articles	articles|supplies|goods for use
+用途	use	
+优惠	favorable	favorable|discounted|preferential
+优美	beautiful	elegant|graceful
+优势	advantage	advantage|superiority
+由此	from this	from this
+邮局	post office	post office
+邮票	postage stamp	postage stamp
+犹豫	hesitate	hesitant|hesitate|undecided
+有害	harmful	bad for|harmful
+有力	powerful	forceful|powerful
+有利	advantageous	advantageous
+有限	limited	finite|limited
+有益	beneficial	good for|beneficial
+有助于	help	contribute to|be helpful for
+幼儿园	kindergarten	kindergarten|nursery school
+娱乐	entertain	entertain|recreation|entertainment
+雨水	rainwater	rainwater
+语气	tone	tone|manner of speaking
+语音	speech sounds	speech sounds
+玉米	corn	corn|maize
+预报	forecast	forecast
+预测	predict	predict
+预订	book	order in advance
+预防	prevent	
+预计	estimate	be expected to
+预约	make an appointment	book in advance|make an appointment
+员工	employee	employee|staff member
+原则	principle	principle|basic rule
+愿望	wish	
+约定	agree on	agree on
+运气	luck	luck|fortune
+运输	transport	transport
+运用	apply	
+在场	be present	be present
+在乎	care about	
+在内	included	included|including
+在于	lie in	lie in|consist in
+赞成	approve	
+糟糕	terrible	too bad
+早期	early period	early stage|early period
+早晚	morning and evening	sooner or later|morning and evening
+早已	long ago	long ago
+造成	cause	
+增强	strengthen	
+赠送	give as a gift	
+展开	unfold	unfold|spread out
+展览	exhibit	exhibit|exhibition
+展示	show	
+展现	reveal	reveal
+站台	platform	
+掌声	applause	applause|clapping
+掌握	master	master|have under control
+账户	account	
+召开	hold	convene
+折扣	discount	discount
+哲学	philosophy	philosophy
+针对	be aimed at	be aimed at|in response to
+珍贵	precious	
+珍惜	cherish	
+真诚	sincere	sincere
+真实	true	
+诊断	diagnose	diagnose|diagnosis
+争取	strive for	work for|strive for|try to obtain
+整齐	neat	neat|tidy|in order
+整体	whole	entirety
+整整	exactly	exactly
+证据	evidence	evidence
+证书	certificate	credential|certificate
+政府	government	government
+政治	politics	politics|political affairs
+知名	well-known	well-known
+执行	carry out	execute|executive
+指导	guide	guide|guidance
+至今	up to now	so far|up to now
+志愿者	volunteer	volunteer
+制定	formulate	lay down|formulate
+制度	system	
+制造	make	manufacture
+制作	make	
+治疗	treat	therapy
+智慧	wisdom	wisdom
+智能	intelligence	smart|intelligence
+中介	agency	agency|intermediary
+中心	center	center
+种类	kind	
+种子	seed	seed
+众多	numerous	numerous
+种植	plant	
+重大	major	major
+重量	weight	
+周年	anniversary	
+逐渐	gradually	
+主持	host	host|preside over
+主动	proactive	proactive|taking the initiative
+主观	subjective	subjective
+主人	host	
+主任	director	director
+主题	theme	theme
+主席	chairman	chairman|chairperson
+住宿	stay	put up
+住址	address	
+注重	pay attention to	
+抓紧	hurry up	hurry up
+专家	expert	expert|specialist
+专心	attentive	focus on|attentive
+转变	change	
+转告	pass on	pass on
+装饰	decorate	decorate|ornament|decoration
+装修	renovate	fit up|renovate
+状况	situation	state of affairs
+状态	state	state
+追求	pursue	pursue|go after
+咨询	consult	seek advice
+姿势	posture	pose|posture
+资格	qualification	eligibility|qualification
+资金	funds	funds|money resources
+资源	resources	resources
+子女	sons and daughters	sons and daughters
+自从	since	ever since
+自动	automatically	automatic|automatically
+自身	oneself	one's own
+自由	free	freedom
+字母	letter	letter
+综合	combine	
+总部	headquarters	head office|headquarters
+总共	in total	in total
+总体	overall	overall
+总统	president	president
+总之	in short	in short|in a word
+租金	rent	rental fee
+足够	be enough	be enough
+阻止	stop	
+组成	form	compose
+组合	combine	combination|put together
+组织	organize	organize
+嘴巴	mouth	
+最初	at first	at first|initially|earliest period
+最佳	best	best|optimal
+尊敬	respect	respectful
+遵守	obey	obey
+作出	make	
+按摩	massage	massage
+案例	case	case|example case
+暗示	hint	hint|suggest indirectly
+昂贵	expensive	costly
+白白	in vain	in vain|needlessly|for nothing
+摆脱	shake off	shake off|get rid of|break free of
+拜访	visit	
+扮演	play	
+伴随	accompany	go along with
+榜样	role model	role model|example to follow
+棒球	baseball	baseball
+保管	keep	for sure|take care of
+保障	safeguard	safeguard
+报社	newspaper office	newspaper office|newspaper publisher
+暴力	violence	violent|violence
+暴露	expose	expose|lay bare
+爆发	break out	erupt|break out|burst out
+爆炸	explode	explode|explosion
+悲观	pessimistic	pessimistic
+悲剧	tragedy	tragedy|tragic play
+悲伤	sad	sorrowful
+北极	the North Pole	arctic|north pole|the arctic|the north pole
+备用	spare	spare
+背心	vest	vest|sleeveless undershirt
+被迫	be forced	be forced|be compelled
+奔跑	run	run fast
+本能	instinct	instinct|instinctive|instinctively
+本身	itself	in itself
+本土	one's own country	native|one's own country
+比方	analogy	analogy
+编辑	edit	edit|editor
+病毒	virus	virus
+脖子	neck	neck
+补偿	compensate	compensate|compensation
+不安	uneasy	uneasy|disturbed
+不曾	never	has not ever
+不得	must not	must not
+不顾	disregard	disregard
+不禁	can't help	can't help|can't refrain from
+不时	from time to time	
+不适	unwell	unwell|indisposed
+不许	not to allow	not to allow
+不已	endlessly	no end|endlessly
+不止	more than	more than|not limited to|without stopping
+布置	arrange	
+步骤	step	step
+部队	army	army
+部位	position	
+猜测	guess	guess|surmise|conjecture
+才华	talent	talent|brilliance
+才能	ability	ability
+财产	property	estate|property
+财富	wealth	riches|wealth
+财务	financial affairs	financial affairs
+采集	collect	
+彩虹	rainbow	rainbow
+彩票	lottery ticket	raffle ticket|lottery ticket
+残疾	disability	disabled|disability|physically disabled
+仓库	warehouse	warehouse|storehouse
+草原	grassland	prairie
+测量	measure	
+策划	plan	
+策略	strategy	tactic|strategy
+层次	gradation	gradation
+层面	aspect	layer|aspect
+差异	difference	divergence
+查询	inquire	inquire
+拆除	demolish	demolish|dismantle|tear down
+常规	routine	routine
+场地	site	site
+场合	occasion	setting|occasion
+场景	scene	scenario
+场面	scene	spectacle
+畅销	sell well	sell well|be a bestseller
+超越	surpass	surpass
+嘲笑	ridicule	mock|ridicule
+潮流	trend	tide|current fashion
+潮湿	damp	damp|humid|moist
+吵架	quarrel	bicker|quarrel|have a row
+撤回	withdraw	revoke|withdraw
+沉重	heavy	heavy|weighty
+称号	title	
+称呼	call	form of address
+称作	be called	
+成交	strike a bargain	complete a deal|strike a bargain
+成千上万	thousands upon thousands	tens of thousands|thousands upon thousands
+呈现	present	present
+承办	undertake	undertake|organize and run
+承诺	promise	promise|commit to
+城镇	town	town|towns and cities
+惩罚	punish	punish|punishment
+持久	lasting	lasting|enduring
+持有	hold	
+尺寸	measurement	measurement
+冲动	impulse	impulse|impulsive|act on impulse
+冲击	impact	hit|impact|shake up
+冲突	clash	clash|conflict
+充实	substantial	fulfilling|substantial
+重建	rebuild	rebuild|reconstruct
+崇拜	worship	idolize|worship|admire greatly
+筹备	prepare	get ready
+出场	come on	
+出境	leave the country	exit the border|leave the country
+出名	famous	
+出入	discrepancy	discrepancy
+出示	show	
+出于	out of	out of|stem from
+初步	preliminary	initial|preliminary
+除非	unless	unless
+处罚	punish	disciplinary action
+储存	store	stockpile
+储蓄	save	savings
+处处	everywhere	in every respect
+穿过	pass through	cross
+传达	pass on	relay
+传染	infect	infect|be contagious
+传染病	infectious disease	contagious disease|infectious disease
+传输	transmit	
+传真	fax	fax|facsimile
+船只	ships	boats|ships|vessels
+窗口	window	counter|service window
+创建	create	
+创立	found	found
+创意	creativity	original|creativity|creative idea
+瓷器	porcelain	chinaware|porcelain
+此刻	at this moment	right now
+次数	number of times	number of times
+匆匆	hurried	hasty|hurried
+匆忙	hurried	rushed
+从未	never	
+脆弱	fragile	weak|fragile|vulnerable
+村庄	village	small village
+挫折	setback	setback|frustrate|frustration
+搭配	match	matching|go well with
+答复	reply	
+打动	move	
+打击	strike	blow|a blow|strike
+打架	fight	fight|come to blows
+打交道	deal with	
+打造	build	forge
+打仗	fight a war	fight a war|go to battle
+大臣	minister	minister|high official
+大吃一惊	be very surprised	be very surprised
+大地	Earth	
+大方	generous	generous|natural and poised
+大伙儿	everyone	all of us
+大师	master	great expert
+大使	ambassador	ambassador
+大致	roughly	roughly|approximate
+代价	price	
+代理	act on behalf of	
+带领	lead	
+贷款	take out a loan	loan|a loan
+担忧	worry	be anxious about
+单纯	simple	pure
+耽误	delay	delay|hold up
+诞生	be born	
+蛋白质	protein	protein
+当场	on the spot	on the spot|at the scene|then and there
+当初	at the beginning	back then|at the beginning
+当代	contemporary	present age|contemporary
+当今	nowadays	present day
+当面	face to face	face to face|someone's face
+当选	be elected	be chosen|be elected
+当天	that same day	very day|that same day
+档案	file	archive
+导师	tutor	tutor|mentor|supervisor
+倒闭	go bankrupt	close down|go bankrupt
+倒是	actually	
+道德	morals	moral|morals|morality
+得以	be able to	
+得知	learn of	learn of|be informed of
+等级	grade	rank
+抵达	arrive	
+抵抗	resist	resist|fight against
+地道	authentic	authentic
+地形	terrain	terrain|topography
+典礼	ceremony	ceremony|celebration
+典型	typical example	typical|typical example
+点燃	light	ignite|set fire to
+电力	electric power	electric power|electricity supply
+电源	power source	power source|power supply
+店铺	shop	
+钓鱼	fish	go fishing
+调动	transfer	mobilize
+订单	order	purchase order
+订婚	get engaged	get engaged|become engaged
+定位	locate	locate|positioning
+定义	definition	define|definition
+动机	motive	motive|motivation
+动力	power	power|driving force
+动态	developments	trends|dynamic|in motion|developments
+动听	pleasant to hear	
+斗争	struggle	
+都市	city	metropolis
+对抗	resist	confrontation
+多亏	thanks to	thanks to|luckily because of
+多余	extra	extra|surplus|superfluous
+夺取	seize	seize|capture
+躲避	hide from	dodge|hide from
+恶心	nauseous	nauseous|feel sick|disgusting
+恶劣	bad	severe
+儿科	pediatrics	pediatrics|pediatric department
+耳环	earring	earring
+二氧化碳	carbon dioxide	carbon dioxide
+发动	start	
+发放	give out	give out
+发光	shine	glow|shine|give off light
+发行	issue	issue
+发育	grow	
+法定	legal	legal|statutory|prescribed by law
+法官	judge	
+法规	laws and regulations	laws and regulations
+凡是	all	
+繁忙	busy	
+繁殖	breed	breed|reproduce
+方位	direction	
+妨碍	hinder	hinder
+访谈	interview	an interview
+放大	enlarge	enlarge|magnify
+肥胖	fat	obese|overweight
+肺炎	pneumonia	pneumonia
+分散	scattered	scatter|scattered
+氛围	atmosphere	atmosphere
+愤怒	angry	anger|furious
+风光	scenery	
+封闭	close off	closed|close off
+奉献	devote	devote|dedicate
+夫人	madam	madam
+服从	obey	submit to
+服用	take	
+符号	symbol	symbol
+福利	welfare	welfare|benefits|well-being
+辅导	tutor	give guidance
+辅助	assist	assist|auxiliary
+负面	negative	
+赋予	give	endow|grant
+富裕	wealthy	wealthy|well-off
+覆盖	cover	cover|spread over
+改编	adapt	rewrite|rearrange
+改造	transform	remodel|transform
+概率	probability	likelihood|probability
+干脆	simply	straightforward
+干扰	disturb	disrupt|interfere with
+干燥	dry	dry|arid|dried out
+尴尬	awkward	awkward
+感激	be grateful	be grateful
+感染	infect	be infected
+感想	thoughts	thoughts|impressions|reflections
+钢笔	fountain pen	fountain pen
+岗位	post	post
+港口	port	port
+高层	high-rise	high-rise|high level
+高超	superb	superb|masterly
+高峰	peak	peak|summit|rush hour
+高尚	noble	noble|virtuous
+高手	expert	skilled person
+稿子	draft	draft|manuscript
+歌唱	sing	praise in song
+革命	revolution	revolution|revolutionary
+隔壁	next door	next door|neighbor's place
+个体	individual	individual entity
+跟随	follow	follow
+跟踪	follow	
+工地	construction site	construction site
+工夫	time	spare time
+公告	announce publicly	public notice|announce publicly
+公开	public	
+公民	citizen	citizen
+公正	fair	
+公众	public	general public
+公主	princess	princess
+攻击	attack	attack|assault
+供给	supply	supply
+供应	supply	
+构造	construct	construct
+孤独	lonely	lonely
+姑姑	aunt	aunt
+古典	classical	classical
+古人	ancients	ancients
+股票	stock	stock
+骨头	bone	bone
+鼓舞	encourage	inspiring
+故障	fault	breakdown|malfunction
+顾问	adviser	adviser|consultant
+关爱	care for	care for|show loving care
+关怀	show solicitude for	show solicitude for
+关联	be related	be related|have a connection
+观光	go sightseeing	tour
+观赏	view and admire	view and admire
+官方	official	official|official side
+官员	official	officer
+管道	pipe	pipe|conduit|pipeline
+归还	return	give back
+规范	standard	norm|standardize
+规划	plan	make a plan
+规矩	rule	well-behaved
+轨道	track	orbit
+贵重	valuable	valuable
+国旗	national flag	national flag
+国王	king	king
+过渡	transition	transition
+过后	afterwards	
+过时	be out of date	outdated
+海岸	coast	coast|seashore
+含义	meaning	implication
+罕见	rare	
+航空	aviation	aviation
+毫不	not at all	not at all
+毫米	millimeter	millimeter
+毫升	milliliter	milliliter
+毫无	not the slightest	not the slightest|completely without
+好感	good impression	good impression|favorable feeling
+合并	merge	merge
+合成	synthesize	synthesize
+和平	peace	peace
+和谐	harmonious	harmonious|in harmony
+核心	core	core
+黑暗	dark	darkness
+痕迹	trace	trace
+衡量	measure	weigh
+洪水	flood	flood|floodwater
+后代	descendants	offspring|descendants|later generations
+后退	move back	retreat|move back|step back
+后者	latter	latter
+忽略	ignore	
+胡子	beard	beard|moustache
+花朵	flower	
+花生	peanut	peanut
+滑冰	ice-skate	ice-skate|ice skating
+滑雪	ski	ski|skiing
+化妆	put on makeup	put on makeup|apply cosmetics
+话筒	microphone	microphone|telephone receiver
+怀念	miss	
+怀孕	be pregnant	conceive|be pregnant
+幻想	fantasize	fantasy|illusion|fantasize
+患者	patient	sufferer
+皇帝	emperor	emperor
+灰尘	dust	dirt|dust
+回报	repay	repay
+回顾	look back on	look back on
+回头	turn one's head	turn one's head
+会见	meet with	meet with
+绘画	paint	paint
+婚姻	marriage	marriage|matrimony
+混合	mix	mix|blend together
+混乱	confused	chaotic|confused|disorderly
+活力	vitality	vitality
+活跃	active	enliven
+火柴	match	
+火灾	fire	conflagration
+货币	currency	currency
+货车	freight truck	freight truck|goods vehicle
+击败	defeat	
+饥饿	hungry	hunger
+机械	machinery	machinery|mechanical
+机遇	opportunity	favorable chance
+机制	mechanism	mechanism
+基地	base	base area
+基金	fund	fund
+基因	gene	gene
+激发	arouse	arouse
+激励	encourage	motivate
+激情	passion	passion|intense emotion
+极端	extreme	extreme
+极为	extremely	
+即便	even if	
+急救	first aid	first aid|emergency treatment
+急切	eager	eager|impatient
+集团	group	corporation|conglomerate
+给予	give	
+纪律	discipline	discipline|rules of conduct
+技巧	skill	trick
+继承	inherit	inherit
+寂寞	lonely	lonesome
+加倍	double	double|doubly|redouble
+加以	apply	
+家属	family members	
+家园	homeland	homeland|native land
+假设	suppose	suppose|hypothesis
+坚定	firm	firm|determined
+坚固	solid	solid|sturdy
+坚决	resolute	resolute
+坚硬	hard	
+肩膀	shoulder	shoulder
+艰难	difficult	
+艰辛	hardships	hardships
+监督	supervise	oversee|supervise|supervision
+兼职	work part-time	part-time job|work part-time
+检测	test	detect
+检验	inspect	inspect
+减弱	weaken	fade|weaken|diminish
+间接	indirect	indirect
+建筑物	building	building
+健全	sound	
+鉴定	appraise	appraise|appraisal
+将军	general	
+奖品	prize	prize
+交际	socialize	socialize|social interaction
+交谈	talk with each other	converse
+郊外	outskirts	outskirts
+胶带	tape	tape|adhesive tape
+胶水	glue	glue
+焦点	focus	focus|central issue
+焦虑	anxious	
+角落	corner	nook|corner
+脚印	footprint	footprint
+教训	teach someone a lesson	lesson
+结实	strong	
+街头	street corner	street corner
+节奏	rhythm	tempo|rhythm
+杰出	outstanding	distinguished
+结尾	ending	ending|final part
+解答	answer	an answer
+解读	interpret	interpret
+解放	liberate	liberate|liberation
+戒指	ring	ring
+借助	use as a means	
+金额	amount of money	sum|amount of money
+金牌	gold medal	gold medal
+金钱	money	
+金融	finance	banking|finance
+金属	metal	metal
+金子	gold	
+进化	evolve	evolve|evolution
+进展	make progress	make progress
+近来	recently	
+惊人	astonishing	astonishing
+惊讶	surprised	surprised|astonished
+精美	exquisite	exquisite|fine and beautiful
+精确	precise	precise
+精通	be proficient in	be proficient in
+精心	carefully	meticulously
+精致	delicate	delicate
+景象	scene	
+警告	warn	warn|give a warning
+竞赛	compete	contest
+镜头	camera lens	shot|camera lens
+纠纷	dispute	dispute
+纠正	correct	
+酒精	alcohol	alcohol|ethanol
+救命	save a life	save a life
+救援	rescue	relief
+救助	help	give aid to
+就算	even if	granted that
+舅舅	mother's brother	mother's brother
+局面	situation	
+举动	action	
+俱乐部	club	club
+剧本	script	script|screenplay|play script
+剧烈	intense	
+聚集	gather	
+捐款	donate money	donation|donate money
+捐赠	donate	donate
+决策	make a decision	decision|make a decision|policy decision
+绝望	despair	despair|give up hope
+军队	army	armed forces
+军人	soldier	soldier|military personnel
+卡片	card	card
+开创	start	
+开关	switch	switch
+开启	open	
+开头	begin	beginning
+看待	regard	regard
+看好	be optimistic about	favor|be optimistic about
+看重	value	
+康复	recover	recuperate
+考察	inspect	
+考验	test	
+科幻	science fiction	science fiction
+可口	tasty	
+可怜	pitiful	pitiful
+可行	feasible	feasible|workable
+渴望	long for	long for|be eager for
+恐惧	fearful	fearful|terrified
+空地	open space	open space|vacant lot
+空闲	free	free time
+口号	slogan	slogan|catchword
+口头	oral	oral|spoken|in words
+枯燥	dull	dull
+夸奖	praise	compliment
+夸张	exaggerated	overstated|exaggerated
+会计	accountant	accountant|accounting
+款式	style	
+困扰	trouble	bother|perplex|trouble
+辣椒	chili pepper	hot pepper|chili pepper
+来临	approach	approach
+来往	have dealings with	have dealings with
+兰花	orchid	orchid
+老实	honest	frank
+老鼠	mouse	rat
+老太太	old lady	old lady|elderly woman
+乐于	be happy to	be happy to
+理念	idea	
+理性	rational	rationality
+力度	strength	
+立场	position	stance
+利息	interest	
+例外	exception	exception|be an exception
+联合国	the United Nations	united nations|the united nations
+联想	associate	associate
+凌晨	before dawn	before dawn
+流动	flow	flow|mobile
+漏洞	hole	flaw|hole|loophole
+录像	videotape	videotape|video recording
+录制	record	
+路程	journey	journey|distance travelled
+旅程	journey	
+旅途	journey	
+履行	fulfill	fulfill
+轮流	take turns	take turns|do in rotation
+轮椅	wheelchair	wheelchair
+轮子	wheel	wheel
+论坛	forum	forum|discussion board
+落地	land	touch the ground
+落后	fall behind	backward|fall behind
+码头	dock	dock|pier|wharf
+蚂蚁	ant	ant
+麦克风	microphone	
+漫长	long	drawn-out
+漫画	comic	comic|manga
+盲人	blind person	blind person
+冒险	take a risk	adventure|take a risk
+贸易	trade	trade
+眉毛	eyebrow	eyebrow
+弥补	make up for	remedy|make up for
+迷人	charming	charming|enchanting|fascinating
+蜜蜂	honeybee	bee|honeybee
+免疫	immunity	immunity|be immune|immunization
+勉强	reluctantly	make do|reluctantly|barely enough
+面部	face	facial
+面粉	flour	flour|wheat flour
+面子	face	feelings
+描绘	depict	depict|portray
+描写	describe	
+民间	popular	popular|among the people|non-governmental
+民众	masses	masses
+民主	democracy	democracy|democratic|of the people
+名额	quota	quota|allotment|number of places
+名气	reputation	fame|renown|reputation
+明亮	bright	shining|luminous
+明明	obviously	plainly|evidently|obviously
+命令	order	
+命名	name	designate
+模仿	imitate	mimic|imitate|imitation
+模拟	simulate	simulate|simulation
+摩托车	motorbike	motorbike|motorcycle
+默默	silently	inwardly|silently
+模样	appearance	
+木材	timber	lumber|timber
+目录	catalog	catalog|contents|directory
+难免	unavoidable	bound to|unavoidable
+脑袋	head	pate
+脑子	brain	
+内衣	underwear	underwear|underclothes
+能量	energy	capacity|capabilities
+能源	energy	energy resources|source of energy
+年度	annual	annual|fiscal year
+念书	study	
+暖气	heating	heating|radiator|central heating
+偶像	idol	icon|idol|object of admiration
+排除	eliminate	exclude|rule out|eliminate
+排练	rehearse	drill|rehearse|rehearsal
+排名	ranking	ranking
+盼望	hope for	hope for
+庞大	huge	vast
+陪同	accompany	accompanying person
+赔偿	compensate	pay for|indemnity
+佩服	admire	admire|be impressed with
+碰撞	collide	collide|collision
+疲劳	fatigue	weary|fatigue|fatigued|weariness
+片刻	a short while	brief spell|short while|a brief spell|a short while
+骗子	cheat	cheat|fraud|swindler
+贫困	poor	poor|poverty|impoverished
+频道	channel	channel
+频繁	frequently	frequent|frequently
+频率	frequency	frequency
+品尝	taste	savor|sample
+平等	equal	on equal terms
+平凡	ordinary	commonplace
+平方	square	squared
+评估	evaluate	assess|assessment
+评论	comment on	comment on|commentary
+迫切	urgent	imperative
+破产	go bankrupt	bankruptcy|break down
+扑灭	put out	put out|extinguish|exterminate
+期望	hope	
+期限	allotted time	time limit|allotted time
+欺骗	deceive	dupe|deceit|deceive
+棋子	chess piece	chessman|chess piece
+启动	start	switch on
+启发	inspire	inspire
+起初	at first	at the outset
+起点	starting point	starting point
+起源	originate	originate
+气氛	atmosphere	ambiance
+气体	gas	gas
+气味	smell	odor|scent|smell
+气质	disposition	disposition
+恰当	appropriate	apt|appropriate
+恰好	just right	as it happens
+恰恰	exactly	
+谦虚	modest	modest|self-effacing|make modest remarks
+前景	future	vista|outlook|prospect
+前提	premise	premise|prerequisite|presupposition
+潜力	potential	potential|latent capacity
+强壮	robust	robust
+墙壁	wall	wall
+强迫	force	force|compel|impose|oblige
+巧妙	ingenious	artful|ingenious
+亲密	close	intimacy
+亲属	relatives	kinsfolk|relatives
+青春	youth	youthful
+青春期	adolescence	puberty|adolescence
+倾听	listen attentively	listen carefully|listen attentively
+倾向	tendency	incline|tend to|tendency
+清晨	early morning	
+清洁	clean	cleanliness
+清理	put in order	clear away
+清扫	sweep	sweep|give a sweeping
+清晰	distinct	clarity|be clear|distinct
+清洗	wash	rinse
+清醒	sober	sober|wake up|sober up|clear-headed|be clear-headed
+情节	plot	plot
+情形	situation	
+求婚	propose	propose
+求救	cry for help	cry for help|ask for rescue
+求助	seek help	seek help
+区分	differentiate	divide|differentiate
+渠道	irrigation ditch	irrigation ditch|channel of communication
+取代	replace	displace|supersede
+权力	power	authority
+全程	whole journey	whole course|whole journey
+缺陷	defect	defect|drawback|deficiency
+群众	masses	multitude
+燃料	fuel	fuel
+热门	in great demand	trendy|in great demand
+热线	hotline	hotline
+人家	other people	
+人士	personage	personage|public figure
+人事	personnel	staffing|human resources|personnel matters
+人行道	pavement	footpath|pavement|sidewalk
+忍受	bear	tolerate
+认错	admit a mistake	admit a mistake|make an apology
+认定	firmly believe	firmly believe
+认可	approve	ratify|approve of
+认同	identify with	endorse|identify with
+认知	know	cognition
+仍旧	still	
+荣誉	honor	glory|honor
+融合	fuse	fuse|blend|harmonize
+融化	melt	melt|thaw|melt away
+融入	blend into	mix into|meld into|blend into|integrate into
+柔软	soft	soft|lithe|supple
+入境	enter a country	enter a country|enter the country
+入选	be selected	be picked|be selected
+弱点	weak point	weakness|weak side|weak point
+散发	send out	emit|give off
+嗓子	throat	larynx|throat
+丧失	lose	be deprived of
+扫描	scan	scan|scanning
+刹车	brake	brake|brakes|stop a vehicle|brake a vehicle
+鲨鱼	shark	shark
+筛选	sieve	sieve|filter|screen out
+山顶	mountaintop	hilltop|mountaintop
+闪电	lightning	lightning
+伤口	wound	wound
+伤亡	be injured or killed	casualties
+伤员	wounded person	injured|wounded person
+商标	trademark	logo|trademark
+上当	be fooled	be fooled|be taken in
+上级	superior	superior|higher level
+上市	go on the market	be listed
+上台	go on stage	go on stage|take office
+舌头	tongue	tongue
+设想	imagine	
+射击	shoot	shoot|shooting
+涉及	involve	involve|relate to
+摄像	videotape	record video
+身心	body and mind	body and mind
+深夜	late at night	deep night|late at night
+神经	nerve	nerve
+神奇	magical	magical|miraculous
+剩余	remaining	leftover|remaining|be left over
+师父	master	
+诗歌	poetry	poem|poetry
+狮子	lion	lion
+十足	full of	full of|one hundred percent
+石油	petroleum	oil|petroleum
+时光	time	
+时机	opportunity	timing|right moment
+时尚	fashion	fashion|stylish|fashionable
+时速	speed per hour	speed per hour
+识别	identify	identify|tell apart
+实话	truth	truth|honest words
+实质	essence	real nature
+使劲	put in effort	put in effort
+士兵	soldier	
+示范	demonstrate	show how|demonstrate|demonstration
+势力	power	
+事后	afterwards	after the event
+事务	affairs	affairs|matters
+试图	try to	try to
+视觉	vision	vision|visual|sense of sight
+视力	eyesight	eyesight
+释放	release	let out|set free
+收藏	collect	
+收购	buy up	buy up
+收取	collect	
+收益	profit	returns
+手臂	arm	
+手法	technique	technique
+手势	gesture	gesture|hand signal
+首要	most important	chief|most important
+书籍	books	publications
+书面	written	written|in written form
+树立	set up	
+数目	number	
+衰老	old and weak	aging|grow old|old and weak
+水流	water flow	stream|water flow
+水面	surface of the water	water surface
+水泥	cement	cement
+瞬间	moment	instant
+思路	way of thinking	way of thinking|train of thought
+思念	miss	think of fondly
+死亡	die	die|death
+搜集	collect	
+素质	quality	level of education|personal qualities
+塑造	shape	mold
+算是	count as	count as|be considered
+岁数	age	
+岁月	years	years|passing years
+损坏	damage	ruin|damage
+损伤	harm	injury
+台风	typhoon	typhoon
+台球	billiards	pool|billiards
+太空	outer space	outer space
+太阳能	solar energy	solar power|solar energy
+谈论	talk about	talk about
+谈判	negotiate	negotiate|hold talks
+弹性	elasticity	elasticity|flexibility
+探索	explore	probe|explore
+探讨	discuss	probe into
+糖果	candy	candy
+逃跑	run away	flee|run away
+淘气	naughty	
+淘汰	eliminate	knock out|be phased out
+套餐	set meal	combo|set meal|package deal
+特长	specialty	specialty|special skill
+特地	specially	
+特定	specific	specific|designated
+特意	specially	
+提取	extract	extract|draw out
+提示	remind	tip|a tip|a hint
+题材	subject matter	subject matter
+体操	gymnastics	gymnastics
+体系	system	framework
+天才	genius	genius|gifted person
+天然	natural	inborn
+天下	world	all under heaven
+天真	innocent	naive|innocent|childlike
+调节	adjust	regulate
+听话	obedient	obedient
+听取	listen to	listen to
+通道	passage	passage|walkway
+通风	ventilate	ventilate|let air in|well-ventilated
+通话	talk on the phone	phone call
+通信	communicate by letter	correspondence|communicate by letter
+通讯	communication	communication
+通用	be in common use	be used universally
+同伴	companion	companion
+同行	travel together	travel together
+同类	of the same kind	same kind
+童话	fairy tale	fairy tale|children's story
+痛快	very happy	very happy
+偷偷	secretly	secretly|stealthily
+头脑	mind	brains
+投票	vote	vote|cast a vote
+投诉	complain	file a complaint
+投资	invest	invest
+透过	through	
+透露	reveal	disclose
+透明	transparent	transparent
+突发	happen suddenly	happen suddenly
+突破	break through	breakthrough|break through|a breakthrough
+图案	pattern	pattern|decorative motif
+图表	chart	chart|graph|diagram
+图像	image	
+徒弟	apprentice	disciple|apprentice
+途径	way	
+团结	unite	
+团体	group	
+推测	guess	infer|speculate
+推销	promote	
+拖延	delay	
+娃娃	doll	doll|small child
+外表	appearance	outward look
+外交	diplomacy	diplomacy|foreign affairs
+外界	outside world	outside world|outside circles
+外科	surgery	surgery
+外来	external	foreign|external|coming from outside
+外甥	sister's son	sister's son
+弯曲	curved	bent|curved|winding
+顽强	tenacious	stubborn|tenacious|indomitable
+万物	all things	all things|everything in nature
+王子	prince	prince
+往后	from now on	
+往来	come and go	come and go
+危机	crisis	crisis
+微小	tiny	tiny|slight|very small
+为难	feel awkward	feel awkward
+为止	up to	up to
+违规	break the rules	break the rules|violate regulations
+维护	maintain	
+维生素	vitamin	vitamin
+委托	entrust	entrust|commission
+为此	for this reason	this end|because of this|for this reason
+为何	why	for what reason
+未必	not necessarily	may not|not necessarily
+未成年人	minor	minor|underage person
+胃口	appetite	liking|appetite
+温和	mild	mild|gentle|moderate
+温柔	gentle and soft	tender|gentle and soft
+文明	civilization	civilized|civilization
+文物	cultural relic	cultural relic|historical artifact
+闻名	be famous	be famous
+乌龟	turtle	turtle|tortoise
+无所谓	not matter	not care|not matter
+无疑	be beyond doubt	undoubtedly|be beyond doubt
+武器	weapon	arms|weapon
+物体	object	object
+误解	misunderstand	
+吸取	absorb	
+习俗	custom	custom
+喜剧	comedy	comedy
+系列	series	set|series
+细胞	cell	cell
+细菌	bacteria	germ|bacteria
+夏令营	summer camp	summer camp
+先前	previously	previously
+限度	limit	
+限于	be limited to	be limited to|be confined to
+线索	clue	clue|thread
+陷入	sink into	sink into|get caught in
+相连	be connected	be connected|be linked together
+相应	corresponding	corresponding
+香肠	sausage	sausage
+香水	perfume	perfume
+向往	yearn for	yearn for
+项链	necklace	necklace
+消除	remove	remove
+消毒	disinfect	disinfect|sterilize
+消防	fire control	fire control|firefighting
+消耗	consume	use up|wear down
+消灭	wipe out	wipe out
+小麦	wheat	wheat
+小气	stingy	petty|stingy
+笑容	smile	smiling expression
+效应	effect	
+协会	association	association
+协调	coordinated	coordinate|coordinated
+协助	assist	give assistance
+携带	carry	bring along
+心爱	beloved	beloved|treasured
+心底	bottom of one's heart	inmost feelings
+心灵	soul	soul
+心目	mind	in one's eyes
+心愿	wish	cherished desire
+心脏	heart	
+薪水	salary	
+信赖	trust	
+信念	belief	belief|conviction
+型号	model	
+修复	repair	
+袖子	sleeve	sleeve
+许可	permit	
+叙述	narrate	narrate|recount
+旋转	rotate	spin|rotate
+选拔	select	select
+学会	academic society	learned society|academic society
+学位	academic degree	academic degree
+学员	student	trainee
+血管	blood vessel	blood vessel
+血型	blood type	blood type
+血压	blood pressure	blood pressure
+血液	blood	blood
+寻求	seek	seek
+循环	circulate	circulate
+淹没	submerge	submerge|drown out
+延期	postpone	extend a deadline
+延伸	extend	extend|stretch|continue outward
+延续	continue	
+严厉	stern	harsh|stern
+言语	words	what one says
+眼光	eyesight	
+眼看	soon	in a moment|watch helplessly
+演奏	play	perform music
+宴会	banquet	banquet|dinner party
+验证	verify	verify|validate|test and confirm
+养老院	nursing home	nursing home|retirement home
+氧气	oxygen	oxygen
+遥远	distant	distant|far away
+要点	main point	main point
+要么	or else	or else
+也好	may as well	may as well|it's also fine
+野生	wild	wild|undomesticated
+野外	outdoors	outdoors
+液体	liquid	liquid
+一辈子	all one's life	a lifetime|all one's life
+一带	area	
+一贯	consistent	
+一流	first-class	top-notch|first-class
+一模一样	exactly the same	exactly the same
+一时	for a while	for a while|temporarily
+一同	together	jointly
+一向	all along	all along|consistently
+一一	one by one	one by one|one after another
+一阵	a burst of	burst of|spell of|a burst of|a spell of
+医药	medicine	
+依旧	still	remain unchanged
+依赖	rely on	
+仪器	instrument	instrument
+仪式	ceremony	ritual
+移民	immigrate	migrate|immigrant|immigrate
+遗产	inheritance	legacy|heritage|inheritance
+遗传	inherit	
+疑惑	doubt	doubt|confusion|be puzzled
+以便	so that	so that
+以免	in order to avoid	lest
+以往	in the past	in the past
+艺人	performer	performer|entertainer
+议论	discuss	discussion
+异常	unusual	unusual|abnormal|unusually
+抑制	restrain	inhibit|restrain|suppress
+引导	guide	
+引发	trigger	spark|trigger
+隐藏	hide	hide|conceal
+隐私	privacy	privacy|private matters
+英雄	hero	hero
+婴儿	baby	baby|infant
+影子	shadow	shadow|reflection
+拥挤	crowded	crowded
+用餐	have a meal	dine
+用处	use	usefulness
+用心	attentive	
+优先	give priority to	take precedence|give priority to
+犹如	be like	be as if
+有机	organic	organic
+浴室	bathroom	shower room
+预定	reserve	reserve
+预料	expect	expect
+预期	expect	anticipate
+欲望	desire	desire
+元素	element	element
+原本	originally	
+原理	principle	basic theory
+原料	raw material	raw material
+原始	primitive	earliest|primitive
+原先	originally	
+圆满	satisfactory	satisfactory
+源于	originate from	originate from
+远程	long-distance	remote
+远方	distant place	faraway land|distant place
+约束	restrain	constrain
+月光	moonlight	moonlight
+月球	moon	
+乐器	musical instrument	musical instrument
+运送	transport	
+运行	run	
+灾难	disaster	disaster|catastrophe
+再生	be reborn	be reborn|regenerate
+在意	care about	
+赞赏	appreciate	
+赞同	agree with	agree with
+遭到	suffer	suffer
+遭受	suffer	be subjected to
+遭遇	encounter	encounter|a misfortune|an experience
+造型	model	a model
+崭新	brand new	brand new
+占据	occupy	occupy|take up
+占有	occupy	
+战斗	battle	battle
+战胜	defeat	
+战争	war	war|warfare
+账单	bill	bill|statement of account
+障碍	obstacle	barrier|obstacle|obstruction
+招待	entertain	
+珍珠	pearl	pearl
+真相	truth	real facts
+枕头	pillow	pillow
+争吵	quarrel	
+争夺	fight for	fight for|compete for
+争论	argue	argue|debate
+争议	be disputed	be disputed|controversy
+征求	seek	
+正规	regular	
+正面	front	front side
+正义	justice	justice|righteous
+证实	confirm	
+政策	policy	policy
+症状	symptom	symptom
+之所以	reason why	reason why
+支撑	support	sustain
+脂肪	fat	
+侄子	nephew	nephew
+值班	be on duty	be on duty|work a shift
+职位	position	
+职务	duty	job title
+职员	office worker	clerk|office worker
+职责	duty	
+指定	appoint	appoint
+指挥	command	command|commander|conductor
+指示	instruct	instruct|directive
+指责	blame	blame|accuse
+至关重要	crucial	crucial|of vital importance
+至于	as for	as to|as for
+制品	product	manufactured goods
+质疑	question	call into doubt
+秩序	order	social order
+智力	intelligence	intellect
+中等	medium	medium|secondary
+中断	interrupt	break off
+中央	center	central
+终点	end point	end point|finish line
+终身	lifelong	lifelong
+钟头	hour	
+中毒	be poisoned	be poisoned|suffer poisoning
+中奖	win a prize	win a lottery
+众人	everyone	all the people
+众所周知	as everyone knows	as everyone knows
+重心	center of gravity	main emphasis|center of gravity
+周边	surrounding area	periphery|surrounding area
+周到	thoughtful	thoughtful|considerate
+周期	cycle	cycle
+珠宝	jewelry	jewels|jewelry
+主导	lead	leading role
+主管	be in charge of	
+主角	main character	protagonist|main character
+主张	advocate	advocate|hold a view
+助理	assistant	assistant
+助手	assistant	helper
+住宅	residence	residence
+祝福	bless	bless|blessing|wish well
+祝愿	wish	
+专利	patent	patent
+专用	for special use	for special use
+专注	focused	focused|concentrate on
+转换	change	convert
+转交	pass on	
+转身	turn around	turn around|turn one's body
+转移	move	divert
+转动	turn	turn
+庄稼	crops	crops|farm plants
+装备	equip	gear|equip
+追究	investigate	look into
+资本	capital	
+资产	assets	assets
+自豪	proud	be proud of
+自杀	commit suicide	kill oneself|commit suicide
+自我	self	self
+自言自语	talk to oneself	mutter|talk to oneself
+自愿	volunteer	
+自助	self-service	help oneself|self-service
+棕色	brown	brown
+总裁	president	ceo
+总理	premier	premier|prime minister
+总算	finally	at long last
+走廊	corridor	hallway|corridor
+足以	be enough to	be enough to|sufficient to
+阻碍	block	block|hindrance
+阻挡	block	
+祖国	motherland	motherland
+祖先	ancestors	ancestors

@@ -1,5 +1,6 @@
 # Build outputs / binaries
 /output/
+/build/
 *.exe
 *.dll
 *.sys

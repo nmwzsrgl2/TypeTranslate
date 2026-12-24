@@ -4,7 +4,7 @@
 
 界面采用磨砂透明玻璃风格（Windows Acrylic 背景模糊 + 自绘圆角控件 + 统一字体）。新增统计小面板，可查看 Token 消耗量、按自定义单价估算的花费，以及仅保存在内存中的最近 20 条翻译记录。
 
-> 当前提供可运行的绿色版单文件：`output/TypeTranslate-dev.exe`。
+> 发行文件位于 `output/`（不纳入仓库）：安装程序 `TypeTranslate-Setup-1.0.0.exe`（约 4.0 MB）；绿色版单文件 `TypeTranslate-dev.exe`。
 
 ## 界面预览
 
@@ -33,8 +33,19 @@
 
 ## 快速开始
 
-1. 运行 `output\TypeTranslate-dev.exe`。首次运行会自动打开设置窗口。
-2. 填写：
+### 安装（推荐）
+
+1. 运行 `TypeTranslate-Setup-1.0.0.exe`。
+2. 阅读并同意 Apache-2.0 许可协议，选择安装位置（默认 `%LOCALAPPDATA%\Programs\TypeTranslate`，按当前用户安装，无需管理员权限）。
+3. 在“附加任务”页可选择“创建桌面快捷方式”和“开机时自动启动 TypeTranslate”（开机自启默认不勾选）。
+4. 安装完成后勾选“运行 TypeTranslate”，首次启动会自动打开设置窗口。
+5. 卸载：在 Windows“设置 → 应用 → 已安装的应用”中卸载 TypeTranslate，或运行开始菜单中的“卸载 TypeTranslate”。卸载会自动关闭正在运行的程序，并清理程序目录、快捷方式、开机自启项与卸载注册表项；`%APPDATA%\TypeTranslate\config.json` 中的配置会保留。
+
+也可以直接运行绿色版 `output\TypeTranslate-dev.exe`，功能与安装版一致。
+
+### 配置大模型接口
+
+1. 填写：
    - **API 地址**：可填到 `/v1`，也可填完整 `/chat/completions` 地址；程序会自动补全：
      - DeepSeek：`https://api.deepseek.com` 或 `https://api.deepseek.com/v1`
      - OpenAI：`https://api.openai.com/v1`
@@ -42,9 +53,9 @@
      - 本地 Ollama：`http://127.0.0.1:11434/v1`（API Key 可留空）
    - **API Key**：对应服务的密钥；无需鉴权的本地服务可留空。
    - **模型名称**：例如 `deepseek-chat`、`gpt-4o-mini`、`qwen-plus` 或本地模型名。
-3. 点击“测试连接”，成功后点击“保存”。配置保存在 `%APPDATA%\TypeTranslate\config.json`。
-4. 在任意输入框选中文字后按 `Alt+Q`。
-5. 右键托盘图标选择“统计面板…”可查看 Token、花费与最近翻译记录；面板中可直接设置每 100 万 Tokens 的单价。
+2. 点击“测试连接”，成功后点击“保存”。配置保存在 `%APPDATA%\TypeTranslate\config.json`。
+3. 在任意输入框选中文字后按 `Alt+Q`。
+4. 右键托盘图标选择“统计面板…”可查看 Token、花费与最近翻译记录；面板中可直接设置每 100 万 Tokens 的单价。
 
 ## 使用方式
 
@@ -152,6 +163,10 @@
 # 构建无控制台开发版
 go build -trimpath -ldflags "-H=windowsgui -s -w" -o output\TypeTranslate-dev.exe .
 
+# 构建发布版与安装包（需要 Inno Setup 6.5+ / 7，使用其 ISCC.exe）
+go build -trimpath -ldflags "-H=windowsgui -s -w" -o build\TypeTranslate.exe .
+ISCC.exe installer\TypeTranslate.iss
+
 # 单元测试
 go test ./test -v
 
@@ -181,6 +196,7 @@ powershell -ExecutionPolicy Bypass -File tools\make_icon.ps1
 - 真实桌面回归 `test\win_hang_regression.py`：4/4 通过——设置窗口 10/10 冷启动 2 秒内保持响应；磨砂设置窗口粘贴 API 地址与 Key 后保存成功；统计面板改单价 1.5 写入配置、Esc 隐藏；Windows 11 记事本划词 `苹果` → `apple` 约 228 ms 且剪贴板恢复；无选区按 `Alt+Q` 静默无弹窗、剪贴板不变。
 - 启动约 76 ms 到主窗口与设置窗口创建完成；空托盘工作集约 17.55 MB，专用提交 47.76 MB。
 - 界面截图：`docs/settings-window.png`、`docs/panel-window.png`（磨砂玻璃透出背景模糊、圆角、统一字体、无小字注解）。
+- 安装包 `output\TypeTranslate-Setup-1.0.0.exe`（Inno Setup 7.1.1 编译，4,187,231 字节）：静默安装、覆盖升级、运行中卸载全部通过——默认安装到 `%LOCALAPPDATA%\Programs\TypeTranslate`；开始菜单与桌面快捷方式指向安装后的 exe 并使用内置图标；开机自启任务写入 `HKCU\Software\Microsoft\Windows\CurrentVersion\Run\TypeTranslate`；卸载会结束运行中的进程并清理程序目录、快捷方式、自启项与卸载注册表项，保留用户配置。安装向导中文界面与 Apache-2.0 许可页已截图检查（`output/installer-wizard.bmp`）。
 
 ## 目录结构
 
@@ -208,6 +224,8 @@ tools/
   build_dict.py                 词库生成脚本
   make_icon.ps1                 图标生成脚本
   clean_outputs.py              output/test 清理脚本
+installer/
+  TypeTranslate.iss            Inno Setup 安装包脚本（版本、安装目录、快捷方式、开机自启任务、卸载清理）
 third_party/                    词库生成所用的公开数据与许可
 docs/                           界面截图（settings-window.png / panel-window.png）
 output/                         开发版 exe、截图与验证记录（保留最近 20 个文件，不纳入仓库）

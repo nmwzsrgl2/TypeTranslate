@@ -4,7 +4,17 @@
 
 界面采用磨砂透明玻璃风格（Windows Acrylic 背景模糊 + 自绘圆角控件 + 统一字体）。新增统计小面板，可查看 Token 消耗量、按自定义单价估算的花费，以及仅保存在内存中的最近 20 条翻译记录。
 
-> 当前交付为可运行的开发版：`output/TypeTranslate-dev.exe`。安装包与正式版在你确认功能后再制作。
+> 当前提供可运行的绿色版单文件：`output/TypeTranslate-dev.exe`。
+
+## 界面预览
+
+设置窗口：
+
+![设置窗口](docs/settings-window.png)
+
+统计面板：
+
+![统计面板](docs/panel-window.png)
 
 ## 功能概览
 
@@ -130,7 +140,7 @@
 - **不保存翻译**：没有历史文件、生词本或磁盘缓存；记录仅保留在内存中最多 20 条。
 - **仅 OpenAI 兼容协议**：只实现 `POST /chat/completions`。
 - **代理**：HTTP 客户端读取进程环境变量代理（`HTTP_PROXY` / `HTTPS_PROXY`），未提供单独的代理设置界面。
-- **API Key 安全**：明文保存在本地配置文件中；如需要，可后续增加 Windows DPAPI 加密。
+- **API Key 安全**：明文保存在本地配置文件中（尚未使用 Windows DPAPI 加密）。
 - **自启动**：仅当前用户生效，不写系统级服务或计划任务。
 - **界面效果**：磨砂模糊依赖 Windows 的亚克力合成；在关闭透明效果、远程桌面或较旧系统上会退化为半透明浅色玻璃底色，功能不受影响。
 
@@ -170,7 +180,7 @@ powershell -ExecutionPolicy Bypass -File tools\make_icon.ps1
 - 进程内集成自测：23/23 全部通过（本地/大模型划词替换、Token 累计、无选区静默、纯数字忽略、LLM 报错恢复、设置自测连接、自绘输入与快捷键校验、保存/恢复快捷键、费用与金额格式化、面板打开与合计、面板改价持久化、滚轮滚动、新记录刷新、面板隐藏、开机自启注册表、配置 6 字段）。
 - 真实桌面回归 `test\win_hang_regression.py`：4/4 通过——设置窗口 10/10 冷启动 2 秒内保持响应；磨砂设置窗口粘贴 API 地址与 Key 后保存成功；统计面板改单价 1.5 写入配置、Esc 隐藏；Windows 11 记事本划词 `苹果` → `apple` 约 228 ms 且剪贴板恢复；无选区按 `Alt+Q` 静默无弹窗、剪贴板不变。
 - 启动约 76 ms 到主窗口与设置窗口创建完成；空托盘工作集约 17.55 MB，专用提交 47.76 MB。
-- 界面截图已实际检视：`output/settings-window.bmp`、`output/panel-window.bmp`（磨砂玻璃透出背景模糊、圆角、统一字体、无小字注解）。
+- 界面截图：`docs/settings-window.png`、`docs/panel-window.png`（磨砂玻璃透出背景模糊、圆角、统一字体、无小字注解）。
 
 ## 目录结构
 
@@ -199,11 +209,11 @@ tools/
   make_icon.ps1                 图标生成脚本
   clean_outputs.py              output/test 清理脚本
 third_party/                    词库生成所用的公开数据与许可
-output/                         开发版 exe、截图与验证记录（保留最近 20 个文件）
+docs/                           界面截图（settings-window.png / panel-window.png）
+output/                         开发版 exe、截图与验证记录（保留最近 20 个文件，不纳入仓库）
+LICENSE                         开源许可（Apache License 2.0）
 ```
 
-## 下一步（待你确认后执行）
+## 开源许可
 
-1. 请在本机试跑新版 `output\TypeTranslate-dev.exe`，确认：划词替换（中英自动方向）、无选区静默行为、统计面板数据与改价、磨砂玻璃界面观感，以及是否还有“选了词却未替换”的具体应用场景需要继续适配。
-2. 确认后制作安装包（计划使用 Inno Setup；当前环境尚未检查/安装该打包工具），提供安装目录、开始菜单/桌面快捷方式、可选开机自启与卸载程序。
-3. 如需将“30MB 以下”严格按专用提交内存（Private Commit）口径验收，需要改用 C++/Win32 原生重写或降低 Go 运行时预留；当前版本满足工作集（Working Set）约 17.6 MB、低于 30 MB，但专用提交约 48 MB。请确认验收口径。
+本项目代码以 **Apache License 2.0** 发布，许可全文见 `LICENSE`。词库生成所用的第三方数据（HSK 3.0 词表、SUBTLEX-CH 词频）遵循各自的许可与署名要求，详见 `THIRD_PARTY_NOTICES.md`。

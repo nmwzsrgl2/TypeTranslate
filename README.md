@@ -4,6 +4,8 @@
 
 界面采用磨砂透明玻璃风格（Windows Acrylic 背景模糊 + 自绘圆角控件 + 统一字体）。新增统计小面板，可查看 Token 消耗量、按自定义单价估算的花费，以及仅保存在内存中的最近 20 条翻译记录。
 
+**下载**：前往 [Releases](https://github.com/nmwzsrgl2/TypeTranslate/releases) 获取 `TypeTranslate-Setup-1.0.0.exe` 安装程序或 `TypeTranslate-1.0.0.zip` 项目压缩包。
+
 > 发行文件位于 `output/`（不纳入仓库）：安装程序 `TypeTranslate-Setup-1.0.0.exe`（约 4.0 MB）；绿色版单文件 `TypeTranslate-dev.exe`。
 
 ## 界面预览

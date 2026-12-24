@@ -4,9 +4,9 @@
 
 界面采用磨砂透明玻璃风格（Windows Acrylic 背景模糊 + 自绘圆角控件 + 统一字体）。新增统计小面板，可查看 Token 消耗量、按自定义单价估算的花费，以及仅保存在内存中的最近 20 条翻译记录。
 
-**下载**：前往 [Releases](https://github.com/nmwzsrgl2/TypeTranslate/releases) 获取 `TypeTranslate-Setup-1.0.0.exe` 安装程序或 `TypeTranslate-1.0.0.zip` 项目压缩包。
+**下载**：前往 [Releases](https://github.com/nmwzsrgl2/TypeTranslate/releases) 获取 `TypeTranslate-Setup-1.0.1.exe` 安装程序或 `TypeTranslate-1.0.1.zip` 项目压缩包。
 
-> 发行文件位于 `output/`（不纳入仓库）：安装程序 `TypeTranslate-Setup-1.0.0.exe`（约 4.0 MB）；绿色版单文件 `TypeTranslate-dev.exe`。
+> 发行文件位于 `output/`（不纳入仓库）：安装程序 `TypeTranslate-Setup-1.0.1.exe`（约 4.0 MB）；绿色版单文件 `TypeTranslate-dev.exe`。
 
 ## 界面预览
 
@@ -37,7 +37,7 @@
 
 ### 安装（推荐）
 
-1. 运行 `TypeTranslate-Setup-1.0.0.exe`。
+1. 运行 `TypeTranslate-Setup-1.0.1.exe`。
 2. 阅读并同意 Apache-2.0 许可协议，选择安装位置（默认 `%LOCALAPPDATA%\Programs\TypeTranslate`，按当前用户安装，无需管理员权限）。
 3. 在“附加任务”页可选择“创建桌面快捷方式”和“开机时自动启动 TypeTranslate”（开机自启默认不勾选）。
 4. 安装完成后勾选“运行 TypeTranslate”，首次启动会自动打开设置窗口。
@@ -153,15 +153,18 @@
 - **不保存翻译**：没有历史文件、生词本或磁盘缓存；记录仅保留在内存中最多 20 条。
 - **仅 OpenAI 兼容协议**：只实现 `POST /chat/completions`。
 - **代理**：HTTP 客户端读取进程环境变量代理（`HTTP_PROXY` / `HTTPS_PROXY`），未提供单独的代理设置界面。
-- **API Key 安全**：明文保存在本地配置文件中（尚未使用 Windows DPAPI 加密）。
+- **API Key 安全**：明文保存在本地配置文件中（尚未使用 Windows DPAPI 加密）。配置与程序安装位置无关——绿色版与安装版共用 `%APPDATA%\TypeTranslate\config.json`，升级或重新安装不会清除已填写的 API Key；如需清空，删除该文件即可。
 - **自启动**：仅当前用户生效，不写系统级服务或计划任务。
 - **界面效果**：磨砂模糊依赖 Windows 的亚克力合成；在关闭透明效果、远程桌面或较旧系统上会退化为半透明浅色玻璃底色，功能不受影响。
 
 ## 开发与构建
 
-环境：Windows 10/11 x64，Go 1.24+（开发验证使用 Go 1.26.3）。项目只依赖 Go 标准库，无第三方 Go 模块。
+环境：Windows 10/11 x64，Go 1.24+（开发验证使用 Go 1.26.3）。项目只依赖 Go 标准库，无第三方 Go 模块（EXE 图标由构建期工具 rsrc 生成 `rsrc_windows_amd64.syso` 并提交，普通构建无需额外步骤）。
 
 ```powershell
+# 重新生成 exe 内嵌图标资源（仅修改 app.ico 后需要；需先 go install github.com/akavel/rsrc@latest）
+rsrc -arch amd64 -ico internal\winui\assets\app.ico -o rsrc_windows_amd64.syso
+
 # 构建无控制台开发版
 go build -trimpath -ldflags "-H=windowsgui -s -w" -o output\TypeTranslate-dev.exe .
 
@@ -198,12 +201,13 @@ powershell -ExecutionPolicy Bypass -File tools\make_icon.ps1
 - 真实桌面回归 `test\win_hang_regression.py`：4/4 通过——设置窗口 10/10 冷启动 2 秒内保持响应；磨砂设置窗口粘贴 API 地址与 Key 后保存成功；统计面板改单价 1.5 写入配置、Esc 隐藏；Windows 11 记事本划词 `苹果` → `apple` 约 228 ms 且剪贴板恢复；无选区按 `Alt+Q` 静默无弹窗、剪贴板不变。
 - 启动约 76 ms 到主窗口与设置窗口创建完成；空托盘工作集约 17.55 MB，专用提交 47.76 MB。
 - 界面截图：`docs/settings-window.png`、`docs/panel-window.png`（磨砂玻璃透出背景模糊、圆角、统一字体、无小字注解）。
-- 安装包 `output\TypeTranslate-Setup-1.0.0.exe`（Inno Setup 7.1.1 编译，4,187,231 字节）：静默安装、覆盖升级、运行中卸载全部通过——默认安装到 `%LOCALAPPDATA%\Programs\TypeTranslate`；开始菜单与桌面快捷方式指向安装后的 exe 并使用内置图标；开机自启任务写入 `HKCU\Software\Microsoft\Windows\CurrentVersion\Run\TypeTranslate`；卸载会结束运行中的进程并清理程序目录、快捷方式、自启项与卸载注册表项，保留用户配置。安装向导中文界面与 Apache-2.0 许可页已截图检查（`output/installer-wizard.bmp`）。
+- 安装包 `output\TypeTranslate-Setup-1.0.1.exe`（Inno Setup 7.1.1 编译，修复 exe 内嵌图标）：静默安装、覆盖升级、运行中卸载全部通过——默认安装到 `%LOCALAPPDATA%\Programs\TypeTranslate`；开始菜单与桌面快捷方式指向安装后的 exe 并使用内置图标；开机自启任务写入 `HKCU\Software\Microsoft\Windows\CurrentVersion\Run\TypeTranslate`；卸载会结束运行中的进程并清理程序目录、快捷方式、自启项与卸载注册表项，保留用户配置。安装向导中文界面与 Apache-2.0 许可页已截图检查（`output/installer-wizard.bmp`）。
 
 ## 目录结构
 
 ```text
 main.go                         入口与命令行参数（--config / --settings / --panel）
+rsrc_windows_amd64.syso         exe 内嵌图标资源（由 rsrc 从 app.ico 生成，go build 自动链接）
 internal/
   core/                         平台无关：语言判定、路由、快捷键、配置、LLM 客户端（含 usage 解析）
   dict/                         内嵌词库加载与查询；data/dict.tsv 为生成数据

@@ -6,7 +6,7 @@
 ;   output\TypeTranslate-Setup-<version>.exe
 
 #define AppName "TypeTranslate"
-#define AppVersion "1.0.0"
+#define AppVersion "1.0.1"
 #define AppPublisher "TypeTranslate"
 #define AppURL "https://github.com/nmwzsrgl2/TypeTranslate"
 #define AppExeName "TypeTranslate.exe"
